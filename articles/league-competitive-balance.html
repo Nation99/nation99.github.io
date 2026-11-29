@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Competitive Balance in Football Leagues</title>
+  <meta name="description" content="Competitive balance describes how evenly success is shared. Learn how to measure points concentration, read spread, and avoid average-led errors.">
+  <meta name="author" content="Nyasha">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://nation99.github.io/articles/league-competitive-balance.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <meta property="og:site_name" content="Elite Football Predictor">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Competitive Balance in Football Leagues">
+  <meta property="og:description" content="Competitive balance describes how evenly success is shared. Learn how to measure points concentration, read spread, and avoid average-led errors.">
+  <meta property="og:url" content="https://nation99.github.io/articles/league-competitive-balance.html">
+  <meta property="og:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-11-29">
+  <meta property="article:modified_time" content="2026-11-29">
+  <meta property="article:section" content="Leagues">
+  <meta property="article:tag" content="competitive balance">
+  <meta property="article:tag" content="league table">
+  <meta property="article:tag" content="points spread">
+  <meta property="article:tag" content="league analysis">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Competitive Balance in Football Leagues">
+  <meta name="twitter:description" content="Competitive balance describes how evenly success is shared. Learn how to measure points concentration, read spread, and avoid average-led errors.">
+  <meta name="twitter:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta name="twitter:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <meta name="adsense-client" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("efp-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    }());
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('js', new Date());
+    gtag('config', 'G-DHC4SNTD6B', { anonymize_ip: true });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DHC4SNTD6B"></script>
+  <!-- AdSense: replace site.adsenseClient with your approved publisher ID and rebuild. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://nation99.github.io/#website","url":"https://nation99.github.io/","name":"Elite Football Predictor","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","publisher":{"@id":"https://nation99.github.io/#organization"},"inLanguage":"en-GB","potentialAction":{"@type":"SearchAction","target":"https://nation99.github.io/articles/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://nation99.github.io/#organization","name":"Elite Football Predictor","url":"https://nation99.github.io/","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","email":"usatonlinetools@gmail.com","logo":{"@type":"ImageObject","url":"https://nation99.github.io/assets/logo.png","width":512,"height":512},"founder":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publishingPrinciples":"https://nation99.github.io/editorial-policy.html","contactPoint":{"@type":"ContactPoint","email":"usatonlinetools@gmail.com","contactType":"editorial"}},{"@type":"WebPage","@id":"https://nation99.github.io/articles/league-competitive-balance.html#webpage","url":"https://nation99.github.io/articles/league-competitive-balance.html","name":"Competitive Balance in Football Leagues","description":"Competitive balance describes how evenly success is shared. Learn how to measure points concentration, read spread, and avoid average-led errors.","isPartOf":{"@id":"https://nation99.github.io/#website"},"inLanguage":"en-GB","about":{"@id":"https://nation99.github.io/#organization"}},{"@type":"BreadcrumbList","@id":"https://nation99.github.io/articles/league-competitive-balance.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nation99.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://nation99.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Leagues","item":"https://nation99.github.io/articles/?category=Leagues"},{"@type":"ListItem","position":4,"name":"Competitive Balance in Football Leagues"}]},{"@type":"Article","@id":"https://nation99.github.io/articles/league-competitive-balance.html#article","headline":"Competitive Balance in Football Leagues","description":"Competitive balance describes how evenly success is shared. Learn how to measure points concentration, read spread, and avoid average-led errors.","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publisher":{"@id":"https://nation99.github.io/#organization"},"mainEntityOfPage":{"@id":"https://nation99.github.io/articles/league-competitive-balance.html#webpage"},"articleSection":"Leagues","keywords":"competitive balance, league table, points spread, league analysis","image":{"@type":"ImageObject","url":"https://nation99.github.io/assets/og-default.png","width":1200,"height":630},"inLanguage":"en-GB","isAccessibleForFree":true},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is competitive balance the same as unpredictability?","acceptedAnswer":{"@type":"Answer","text":"No. Competitive balance describes how widely team strength and success are distributed. Unpredictability describes how often results deviate from expectations. A balanced league can still have clear favourites, and an unbalanced league can produce surprising results."}},{"@type":"Question","name":"How is competitive balance measured?","acceptedAnswer":{"@type":"Answer","text":"Common measures include the points gap between top and bottom, standard deviation of points per game, shares of points or titles held by leading clubs, and ratios such as Noll-Scully. Report several and state the sample."}},{"@type":"Question","name":"Does one dominant team make a league unbalanced?","acceptedAnswer":{"@type":"Answer","text":"It can, but the rest of the distribution matters. A league with one outstanding champion and a tightly matched middle differs from one with a wide gap between top and bottom. Look at the median, spread, and concentration of points, not just the champion's total."}}]}]}</script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="brand" href="../" aria-label="Elite Football Predictor home">
+        <span class="brand-mark" aria-hidden="true">EFP</span>
+        <span class="brand-text">
+          <span>Elite Football Predictor</span>
+          <small>Analytics and education</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Home</a><a href="../predictor.html">Predictor</a><a href="./" aria-current="page">Articles</a><a href="../glossary.html">Glossary</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-menu">
+            <a href="../editorial-policy.html">Editorial policy</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../responsible-gambling.html">Responsible gambling</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="wrap">
+        <p class="mobile-label">Explore</p>
+        <ul>
+          <li><a href="../">Home</a></li><li><a href="../predictor.html">Predictor</a></li><li><a href="./" aria-current="page">Articles</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <p class="mobile-label">Policies and standards</p>
+        <ul>
+          <li><a href="../editorial-policy.html">Editorial policy</a></li><li><a href="../privacy.html">Privacy policy</a></li><li><a href="../terms.html">Terms of use</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+        </ul>
+        <p class="mobile-note">Estimates are not advice. 18+. <a href="../responsible-gambling.html">Support and responsible gambling</a>.</p>
+      </div>
+    </div>
+  </header>
+  
+  <main id="main">
+    <div class="wrap">
+      
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../">Home</a></li><li><a href="./">Articles</a></li><li><a href="./?category=Leagues">Leagues</a></li><li><span aria-current="page">Competitive Balance in Football Leagues</span></li>
+    </ol>
+  </nav>
+      <header class="article-header">
+        <p class="eyebrow">Leagues</p>
+        <h1>Competitive Balance in Football Leagues</h1>
+        <p class="article-dek">Competitive balance is about how widely a league spreads its success. Measuring it well means looking past the champion&#39;s points total and asking who else had a realistic chance.</p>
+        <div class="byline">
+          <span>By <strong>Nyasha</strong></span>
+          <span>Published <time datetime="2026-11-29">29 November 2026</time></span>
+          <span>Last updated <time datetime="2026-11-29">29 November 2026</time></span>
+          <span>9 min read</span>
+        </div>
+      </header>
+    </div>
+    <div class="wrap">
+  <aside class="ad-slot ad-slot--hero" aria-label="Advertisement" data-ad-slot="0000000001">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside></div>
+    <div class="wrap article-layout">
+      <article class="article-body">
+        <p>Every league produces a table, but not every table describes the same kind of competition. In one division the title may be decided by a single point and half the clubs may finish within ten points of the median. In another, the champion may be twenty points clear by March and the bottom club may be cut adrift long before the final day.</p>
+<p>Competitive balance is the term for that difference. It asks how evenly the chances of success are distributed and whether one club or a small group dominates.</p>
+<p>This guide explains the idea, shows how to measure it, and sets out why a league average can hide more than it reveals.</p>
+        
+  <aside class="takeaways" aria-labelledby="takeaways-title">
+    <h2 id="takeaways-title">Key takeaways</h2>
+    <ul><li>Competitive balance describes how widely success is spread across a league, not how exciting individual matches are.</li><li>Points spread, concentration, and the gap between top and median teams measure different parts of the same idea.</li><li>A dominant team pulls the average upward, so the mean can describe almost nobody.</li><li>Balance shifts with revenue rules, promotion and relegation, and the strength of the strongest clubs.</li><li>Use balanced-league assumptions with care: a narrow spread changes base rates but does not make results predictable.</li></ul>
+  </aside>
+        
+      <section aria-labelledby="what-competitive-balance-means">
+        <h2 id="what-competitive-balance-means">What competitive balance means</h2>
+        <p>Competitive balance is the degree to which the clubs in a competition have similar chances of success. It is a property of the league rather than of a single match. A league can produce dramatic matches every week and still be lopsided if the same two clubs win the title for a decade.</p>
+<p>The idea has three layers. The first is within a season: how far apart are the clubs in points, goal difference, and underlying performance? The second is across seasons: how often does the title change hands? The third is between divisions: can promoted clubs establish themselves, or is the gap between tiers too large to close?</p>
+<p>These layers can move in different directions. A league may have a close race for second place while the champion finishes far ahead. It may have a different champion every year while the same three clubs fill the top three places. A single number cannot capture all of that, and balance is partly a value judgement: closeness can reflect excellence being spread evenly or a lack of outstanding teams.</p>
+      </section>
+      <section aria-labelledby="measuring-points-spread-and-concentration">
+        <h2 id="measuring-points-spread-and-concentration">Measuring points spread and concentration</h2>
+        <p>The simplest measure is the points gap between the top and bottom club. One exceptional champion or one unusually weak bottom club can define the entire range, even if the middle of the table is tightly packed.</p>
+<p>A better starting point is the standard deviation of points per game. It measures how tightly clubs cluster around the league average. A low value means most clubs are close together; a high value means the distribution is stretched. Points per game is preferable to raw points when clubs have played different numbers of matches.</p>
+<p>Concentration measures ask a different question: how much of the league's success belongs to a small group? One version is the share of all points won by the top two or top three clubs. Another is the share of titles won by the most successful club over ten or twenty seasons.</p>
+<p>A useful normalised measure is points indexed to the league average. Divide each club's points by the league average and multiply by 100. A club on 120 has won twenty per cent more points than the average; a club on 80 has won twenty per cent fewer. The index reduces the effect of different draw rates and makes leagues or seasons easier to compare.</p>
+<p>More formal methods exist. The Noll-Scully ratio divides the observed standard deviation of win percentages by the standard deviation expected if every club were equally strong. A ratio close to one suggests results near parity; larger values suggest greater separation. Draws complicate the benchmark, so use the ratio to compare similar competitions rather than to declare a universal threshold.</p>
+      </section>
+      <section aria-labelledby="why-dominant-teams-distort-averages">
+        <h2 id="why-dominant-teams-distort-averages">Why dominant teams distort averages</h2>
+        <p>League averages are sensitive to outliers. Imagine a ten-club league where the champion wins 95 points and the other nine clubs each win 50. The average is 54.5 points, but no club is close to it. The median, which is 50, describes the typical club far better.</p>
+<p>The same distortion affects standard deviation. A single dominant team can push the spread upward even if the other nine clubs are evenly matched. A league with one outlier is not necessarily a league with a broad gap between rich and poor. It may be a league with one outstanding team and a competitive rest.</p>
+<p>Averages also blend regimes. A twenty-year average includes different revenue rules, different numbers of Champions League places, and different promotion and relegation patterns. It may describe a competition that no longer exists. Rolling windows of three to five seasons are usually more informative than a single long-run figure.</p>
+<p>The practical fix is to report the distribution, not just its centre. Show the median, the range, the top share, and the number of clubs within a band around the average. That set of numbers tells a reader whether the league is compressed, stretched, or shaped by one extreme club.</p>
+      </section>
+  <aside class="ad-slot ad-slot--inline" aria-label="Advertisement" data-ad-slot="0000000002">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      <section aria-labelledby="worked-example">
+        <h2 id="worked-example">A worked example</h2>
+        <p>The table below is invented for teaching. It compares two hypothetical ten-club leagues over a 38-match season. The index is club points divided by the league average, multiplied by 100. League A's average is 58.1 points; League B's is 60.0.</p>
+<div class="table-wrap">
+<table>
+<caption>Invented points distribution for two illustrative leagues</caption>
+<thead><tr><th>Position</th><th>League A points</th><th>League A index</th><th>League B points</th><th>League B index</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>92</td><td>158</td><td>78</td><td>130</td></tr>
+<tr><td>2</td><td>85</td><td>146</td><td>74</td><td>123</td></tr>
+<tr><td>3</td><td>71</td><td>122</td><td>70</td><td>117</td></tr>
+<tr><td>4</td><td>66</td><td>114</td><td>66</td><td>110</td></tr>
+<tr><td>5</td><td>58</td><td>100</td><td>62</td><td>103</td></tr>
+<tr><td>6</td><td>52</td><td>90</td><td>58</td><td>97</td></tr>
+<tr><td>7</td><td>48</td><td>83</td><td>54</td><td>90</td></tr>
+<tr><td>8</td><td>44</td><td>76</td><td>50</td><td>83</td></tr>
+<tr><td>9</td><td>38</td><td>65</td><td>46</td><td>77</td></tr>
+<tr><td>10</td><td>27</td><td>46</td><td>42</td><td>70</td></tr>
+</tbody>
+</table>
+</div>
+<p>League A is top-heavy. Its champion is 58 per cent above the average and its bottom club is 54 per cent below. The top two clubs take 30.5 per cent of all points, and six of the ten clubs finish below the mean. The median is 55 points, three below the average. Only two clubs sit within ten per cent of the average.</p>
+<p>League B is compressed. Its champion is 30 per cent above the average, its bottom club is 30 per cent below, and the top two take 25.3 per cent of all points. The mean and median are both 60, and four clubs sit within ten per cent of the average. The index range is 60 points, compared with 112 in League A.</p>
+<p>The lesson is not that League B is better. The same points column produces different shapes, and a projection built on either average would mislead in a different direction.</p>
+      </section>
+      <section aria-labelledby="what-balance-means-for-analysis">
+        <h2 id="what-balance-means-for-analysis">What balance means for analysis</h2>
+        <p>League-wide base rates are mixtures. A home-win percentage or an average goals figure across a whole division blends matches between equals with matches between clubs at opposite ends of the table. In a top-heavy league that mixture is wider, so a single league average can be a poor guide to any particular fixture. Segmentation matters for table reading too, as our guide to <a href="league-table-beyond-points.html">reading a league table beyond points</a> explains.</p>
+<p>Balance also changes the meaning of thresholds. A club that needs 40 points to survive in one league may need 32 in another. A title challenge may require 90 points in a league with an outstanding leader and 78 in a more compressed one. Historical thresholds apply only when the distribution is similar.</p>
+<p>Promoted clubs are especially sensitive to the shape of the league. A narrow gap between divisions can help a promoted side adapt; a wide gap in resources can make the first season a battle for survival. Our guide to <a href="promoted-teams-guide.html">promoted teams</a> covers the adaptation problems.</p>
+<p>A balanced league does not make every match a coin flip. It narrows the distribution of quality, which changes the size of the favourite's edge. Expected points can express that edge, as our guide to <a href="expected-points-xp.html">expected points</a> explains.</p>
+      </section>
+      <section aria-labelledby="common-mistakes">
+        <h2 id="common-mistakes">Common mistakes</h2>
+        <ul>
+<li><strong>Judging balance from one season.</strong> A single campaign can be shaped by injuries, a surprise champion, or a weak promoted group. Use several seasons before drawing a structural conclusion.</li>
+<li><strong>Confusing balance with unpredictability.</strong> A close league can still have strong favourites in individual matches. A lopsided league can produce random results every week.</li>
+<li><strong>Comparing raw points across leagues.</strong> Different draw rates, match counts, and point systems make raw totals a poor comparison. Index to the average or use points per game.</li>
+<li><strong>Treating the mean as the typical club.</strong> One dominant team can move the average away from the median and make the league look more even or more uneven than it is.</li>
+<li><strong>Ignoring rule and revenue changes.</strong> A long average can blend eras with different financial rules, European access, and squad regulations.</li>
+<li><strong>Reading the champion's total as the whole story.</strong> A dominant champion can coexist with a competitive middle. Check the rest of the distribution.</li>
+</ul>
+      </section>
+      <section aria-labelledby="limits">
+        <h2 id="limits">Limits and practical use</h2>
+        <p>Every balance measure depends on a definition. Points spread ignores matches played, concentration measures depend on how many clubs are included, and the Noll-Scully ratio assumes a model of an even competition.</p>
+<p>Outcome measures also miss structural balance. A league can look close while the same clubs dominate revenue, youth recruitment, and squad value. Results may be compressed by good management or random variation while resources diverge.</p>
+<p>Balance can change quickly. A new broadcast deal, a change to European qualification, or investment in one club can reshape the distribution within a few seasons. Treat any figure as a dated snapshot, not a permanent law.</p>
+<p>Used carefully, competitive balance tells you whether a league's averages are representative, whether its historical thresholds still apply, and how much separation to expect between its best and weakest clubs. It does not predict the next match.</p>
+      </section>
+        
+  <section class="article-faq" aria-labelledby="article-faq-title">
+    <h2 id="article-faq-title">Frequently asked questions</h2>
+    
+    <details class="faq-item">
+      <summary>Is competitive balance the same as unpredictability?</summary>
+      <div class="faq-answer"><p>No. Competitive balance describes how widely team strength and success are distributed. Unpredictability describes how often results deviate from expectations. A balanced league can still have clear favourites, and an unbalanced league can produce surprising results.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>How is competitive balance measured?</summary>
+      <div class="faq-answer"><p>Common measures include the points gap between top and bottom, standard deviation of points per game, shares of points or titles held by leading clubs, and ratios such as Noll-Scully. Report several and state the sample.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Does one dominant team make a league unbalanced?</summary>
+      <div class="faq-answer"><p>It can, but the rest of the distribution matters. A league with one outstanding champion and a tightly matched middle differs from one with a wide gap between top and bottom. Look at the median, spread, and concentration of points, not just the champion&#39;s total.</p></div>
+    </details>
+  </section>
+        
+  <div class="author-box">
+    <div class="avatar" aria-hidden="true">N</div>
+    <div>
+      <strong>Nyasha</strong>
+      <p>Founder and editor of Elite Football Predictor. Writes about football data, tactical structure, and the limits of prediction. No tips, no bookmaker links, no invented track record.</p>
+      <p><a href="../about.html">About the author</a> &middot; <a href="../editorial-policy.html">Editorial policy</a> &middot; <a href="../contact.html">Contact</a></p>
+    </div>
+  </div>
+        
+  <aside class="ad-slot ad-slot--end" aria-label="Advertisement" data-ad-slot="0000000004">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      </article>
+      <aside class="article-side" aria-label="Article contents and advertising">
+        
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#what-competitive-balance-means">What competitive balance means</a></li><li><a href="#measuring-points-spread-and-concentration">Measuring points spread and concentration</a></li><li><a href="#why-dominant-teams-distort-averages">Why dominant teams distort averages</a></li><li><a href="#worked-example">A worked example</a></li><li><a href="#what-balance-means-for-analysis">What balance means for analysis</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#limits">Limits and practical use</a></li>
+    </ol>
+  </nav>
+        
+  <aside class="ad-slot ad-slot--sidebar" aria-label="Advertisement" data-ad-slot="0000000003">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+        <div class="side-note">
+          <strong>How to read this site</strong>
+          <p>Every number here is an estimate. We explain the method, show the uncertainty, and never present a model output as advice.</p>
+          <p><a href="../editorial-policy.html">Our editorial policy</a></p>
+        </div>
+      </aside>
+    </div>
+    <div class="wrap">
+  <aside class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Related reading</h2>
+    <div class="related-grid">
+      
+      <a class="related-card" href="league-table-beyond-points.html">
+        <span class="cat">Leagues</span>
+        <strong>Reading a League Table Beyond Points</strong>
+      </a>
+      <a class="related-card" href="expected-points-xp.html">
+        <span class="cat">xG and Stats</span>
+        <strong>Expected Points (xP): A Better League Table</strong>
+      </a>
+      <a class="related-card" href="promoted-teams-guide.html">
+        <span class="cat">Leagues</span>
+        <strong>Promoted Teams: A Season Analysis Guide</strong>
+      </a>
+    </div>
+  </aside></div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">EFP</span>
+            <strong>Elite Football Predictor</strong>
+          </div>
+          <p>Football analytics explained in plain language. We publish original guides, a transparent statistical model, and honest notes on uncertainty.</p>
+          <p class="footer-age"><span class="age-badge">18+</span> Estimates are not advice. If gambling is affecting your life, stop and seek support.</p>
+        </div>
+        <nav aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explore</h2>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../predictor.html">Predictor tool</a></li>
+            <li><a href="./">Articles</a></li>
+            <li><a href="./?category=xG%20and%20Stats">xG and stats</a></li>
+            <li><a href="./?category=Tactics">Tactics</a></li>
+            <li><a href="../glossary.html">Glossary</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-company">
+          <h2 id="footer-company">Company</h2>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../editorial-policy.html">Editorial policy</a></li>
+            <li><a href="./?category=Beginner%20Guides">Beginner guides</a></li>
+            <li><a href="./?category=Leagues">League guides</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-legal">
+          <h2 id="footer-legal">Legal</h2>
+          <ul>
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+            <li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+            <li><button class="link-button" type="button" data-open-consent>Manage cookie settings</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-help">
+        <p><strong>Need support?</strong> GambleAware, BeGambleAware and Gamblers Anonymous offer free, independent help.</p>
+        <div class="footer-help-links">
+          <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+          <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+          <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elite Football Predictor. All rights reserved.</p>
+        <p>Estimates are not advice. No bookmaker links. No betting transactions. 18+.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <section class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+    <h2 id="cookieTitle">Cookies and your choice</h2>
+    <p id="cookieText">We use essential cookies to run the site. With your permission, we also use analytics and advertising cookies to understand traffic and fund the site. You can change your choice at any time. Read our <a href="../privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-consent="reject">Reject non-essential</button>
+      <button class="btn btn-primary btn-sm" type="button" data-consent="accept">Accept all</button>
+    </div>
+    <p class="cookie-note">Essential storage is always on. Advertising and analytics stay off until you accept.</p>
+  </section>
+  
+  <script src="../assets/js/predictor.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
