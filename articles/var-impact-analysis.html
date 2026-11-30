@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VAR and Match Analysis: What Changed</title>
+  <meta name="description" content="VAR changed penalties, offsides, added time, and game state. Learn why old baselines mislead and how to compare pre-VAR and VAR eras.">
+  <meta name="author" content="Nyasha">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://nation99.github.io/articles/var-impact-analysis.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <meta property="og:site_name" content="Elite Football Predictor">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="VAR and Match Analysis: What Changed">
+  <meta property="og:description" content="VAR changed penalties, offsides, added time, and game state. Learn why old baselines mislead and how to compare pre-VAR and VAR eras.">
+  <meta property="og:url" content="https://nation99.github.io/articles/var-impact-analysis.html">
+  <meta property="og:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-11-30">
+  <meta property="article:modified_time" content="2026-11-30">
+  <meta property="article:section" content="Leagues">
+  <meta property="article:tag" content="VAR">
+  <meta property="article:tag" content="refereeing">
+  <meta property="article:tag" content="match analysis">
+  <meta property="article:tag" content="added time">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VAR and Match Analysis: What Changed">
+  <meta name="twitter:description" content="VAR changed penalties, offsides, added time, and game state. Learn why old baselines mislead and how to compare pre-VAR and VAR eras.">
+  <meta name="twitter:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta name="twitter:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <meta name="adsense-client" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("efp-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    }());
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('js', new Date());
+    gtag('config', 'G-DHC4SNTD6B', { anonymize_ip: true });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DHC4SNTD6B"></script>
+  <!-- AdSense: replace site.adsenseClient with your approved publisher ID and rebuild. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://nation99.github.io/#website","url":"https://nation99.github.io/","name":"Elite Football Predictor","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","publisher":{"@id":"https://nation99.github.io/#organization"},"inLanguage":"en-GB","potentialAction":{"@type":"SearchAction","target":"https://nation99.github.io/articles/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://nation99.github.io/#organization","name":"Elite Football Predictor","url":"https://nation99.github.io/","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","email":"usatonlinetools@gmail.com","logo":{"@type":"ImageObject","url":"https://nation99.github.io/assets/logo.png","width":512,"height":512},"founder":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publishingPrinciples":"https://nation99.github.io/editorial-policy.html","contactPoint":{"@type":"ContactPoint","email":"usatonlinetools@gmail.com","contactType":"editorial"}},{"@type":"WebPage","@id":"https://nation99.github.io/articles/var-impact-analysis.html#webpage","url":"https://nation99.github.io/articles/var-impact-analysis.html","name":"VAR and Match Analysis: What Changed","description":"VAR changed penalties, offsides, added time, and game state. Learn why old baselines mislead and how to compare pre-VAR and VAR eras.","isPartOf":{"@id":"https://nation99.github.io/#website"},"inLanguage":"en-GB","about":{"@id":"https://nation99.github.io/#organization"}},{"@type":"BreadcrumbList","@id":"https://nation99.github.io/articles/var-impact-analysis.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nation99.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://nation99.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Leagues","item":"https://nation99.github.io/articles/?category=Leagues"},{"@type":"ListItem","position":4,"name":"VAR and Match Analysis: What Changed"}]},{"@type":"Article","@id":"https://nation99.github.io/articles/var-impact-analysis.html#article","headline":"VAR and Match Analysis: What Changed","description":"VAR changed penalties, offsides, added time, and game state. Learn why old baselines mislead and how to compare pre-VAR and VAR eras.","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publisher":{"@id":"https://nation99.github.io/#organization"},"mainEntityOfPage":{"@id":"https://nation99.github.io/articles/var-impact-analysis.html#webpage"},"articleSection":"Leagues","keywords":"VAR, refereeing, match analysis, added time","image":{"@type":"ImageObject","url":"https://nation99.github.io/assets/og-default.png","width":1200,"height":630},"inLanguage":"en-GB","isAccessibleForFree":true},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Did VAR increase the number of penalties?","acceptedAnswer":{"@type":"Answer","text":"Penalty awards rose in many leagues after VAR, but the increase was modest and varied. Handball interpretation and review thresholds make it hard to attribute the whole rise to VAR."}},{"@type":"Question","name":"Does VAR reduce the number of goals?","acceptedAnswer":{"@type":"Answer","text":"There is no simple answer. More goals are disallowed, but more accurate offside decisions can also allow goals that would previously have been flagged. Longer added time and more penalties push the other way. The net effect is small and competition-specific."}},{"@type":"Question","name":"Can pre-VAR data still be used in analysis?","acceptedAnswer":{"@type":"Answer","text":"Yes, but with care. Pre-VAR data remains useful for style, chance creation, and many tactical questions. Baselines for penalties, disallowed goals, added time, and late goals should be recalculated for the era you are studying."}}]}]}</script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="brand" href="../" aria-label="Elite Football Predictor home">
+        <span class="brand-mark" aria-hidden="true">EFP</span>
+        <span class="brand-text">
+          <span>Elite Football Predictor</span>
+          <small>Analytics and education</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Home</a><a href="../predictor.html">Predictor</a><a href="./" aria-current="page">Articles</a><a href="../glossary.html">Glossary</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-menu">
+            <a href="../editorial-policy.html">Editorial policy</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../responsible-gambling.html">Responsible gambling</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="wrap">
+        <p class="mobile-label">Explore</p>
+        <ul>
+          <li><a href="../">Home</a></li><li><a href="../predictor.html">Predictor</a></li><li><a href="./" aria-current="page">Articles</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <p class="mobile-label">Policies and standards</p>
+        <ul>
+          <li><a href="../editorial-policy.html">Editorial policy</a></li><li><a href="../privacy.html">Privacy policy</a></li><li><a href="../terms.html">Terms of use</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+        </ul>
+        <p class="mobile-note">Estimates are not advice. 18+. <a href="../responsible-gambling.html">Support and responsible gambling</a>.</p>
+      </div>
+    </div>
+  </header>
+  
+  <main id="main">
+    <div class="wrap">
+      
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../">Home</a></li><li><a href="./">Articles</a></li><li><a href="./?category=Leagues">Leagues</a></li><li><span aria-current="page">VAR and Match Analysis: What Changed</span></li>
+    </ol>
+  </nav>
+      <header class="article-header">
+        <p class="eyebrow">Leagues</p>
+        <h1>VAR and Match Analysis: What Changed</h1>
+        <p class="article-dek">VAR changed more than the number of penalties. It changed how long matches last, when goals count, and how teams behave after a decision.</p>
+        <div class="byline">
+          <span>By <strong>Nyasha</strong></span>
+          <span>Published <time datetime="2026-11-30">30 November 2026</time></span>
+          <span>Last updated <time datetime="2026-11-30">30 November 2026</time></span>
+          <span>9 min read</span>
+        </div>
+      </header>
+    </div>
+    <div class="wrap">
+  <aside class="ad-slot ad-slot--hero" aria-label="Advertisement" data-ad-slot="0000000001">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside></div>
+    <div class="wrap article-layout">
+      <article class="article-body">
+        <p>Video assistant referees were introduced to reduce clear and obvious errors. The scope was narrow at first: goals, penalty decisions, direct red cards, and mistaken identity. The effect has not stayed narrow: reviews change the score, the clock, and the risk each team is willing to take.</p>
+<p>That makes the pre-VAR and VAR eras awkward to compare. A penalty average built from 2014 matches may not describe 2024, and a single cut-off date can hide rule changes that arrived after VAR. The analytical problem is deciding which differences matter, by how much, and for which question.</p>
+<p>This guide covers penalties, offsides, added time, and game state, then sets out a practical way to analyse matches across the two eras.</p>
+        
+  <aside class="takeaways" aria-labelledby="takeaways-title">
+    <h2 id="takeaways-title">Key takeaways</h2>
+    <ul><li>VAR affects both the number of decisions and the way a match unfolds after them.</li><li>Penalty and offside effects are small in goals per match, but they cluster in high-leverage moments.</li><li>Added time has risen, extending the period in which late goals can arrive.</li><li>Rule changes inside the VAR era matter as much as VAR itself, so one cut-off date is rarely enough.</li><li>Compare eras with per-match rates, clear samples, and process measures kept separate from outcomes.</li></ul>
+  </aside>
+        
+      <section aria-labelledby="what-var-changes">
+        <h2 id="what-var-changes">What VAR actually changes</h2>
+        <p>VAR can review four categories of decision: goals, penalties, direct red cards, and mistaken identity. Some reviews are initiated by the referee on the pitch; others are checked silently by the video team. The threshold is usually described as clear and obvious error, a judgement rather than a measurement.</p>
+<p>The system also changes the match environment. Reviews take time, players wait, and the referee may change a decision after watching a screen. A review that confirms the original call can still disrupt rhythm.</p>
+<p>Adoption has been staggered. Some leagues introduced VAR in 2018, others later, and protocols differ. Pooling every league into one VAR group mixes several treatments.</p>
+<p>VAR is not the only change in the period. Handball interpretations, added-time enforcement, substitution rules, and offside technology have all moved, so any comparison needs to separate them where possible.</p>
+      </section>
+      <section aria-labelledby="penalties">
+        <h2 id="penalties">Penalties: a modest shift, not a revolution</h2>
+        <p>Penalty awards rose in many leagues after VAR, but the size and timing of the increase varied. Part of the rise came from reviews catching clear errors. Part came from a stricter handball interpretation that coincided with the early VAR years. Separating the two is difficult.</p>
+<p>Conversion has been more stable, generally sitting in the high seventies as a percentage across large samples. A penalty is still a single event with a goalkeeper, a taker, and a pressure context. A team with five penalties in ten matches has a small sample, and its conversion can swing without any change in skill.</p>
+<p>The effect on goals is smaller than the debate suggests. Five extra penalties per hundred matches at about 79 per cent is roughly four extra penalty goals per hundred, or 0.04 per match. That is real, but small beside a total near 2.7 goals per match.</p>
+<p>Timing matters more than the average. A penalty at 0-0 in the 20th minute changes the game differently from one at 2-2 in the 90th. Our guide to <a href="penalty-analysis.html">penalty analysis</a> covers conversion and sample-size limits, while the guide to <a href="referee-tendencies.html">referee tendencies</a> explains why penalty rates need context.</p>
+      </section>
+      <section aria-labelledby="offsides-and-added-time">
+        <h2 id="offsides-and-added-time">Offsides, added time, and match length</h2>
+        <p>Offside is where VAR most visibly changes outcomes. Tight calls can now be reviewed frame by frame, and goals are disallowed for margins that would have been invisible in real time. Semi-automated offside systems have reduced some delays, but marginal cases remain.</p>
+<p>The net effect on goals is less obvious than the number of disallowed goals suggests. A review can remove a goal that was wrongly allowed as well as one that was wrongly awarded, and more accurate decisions may allow goals that a flag would have cancelled. The direction depends on the balance of errors before VAR.</p>
+<p>Added time has moved more clearly. Around 2022-23, several competitions began counting stoppages for substitutions, injuries, celebrations, and reviews more strictly. Matches became longer, with some finishing near 99 minutes instead of 94.</p>
+<p>That extra time is not neutral. More minutes mean more chances for a late goal, more fatigue, and more space as teams chase a result. It also changes per-90 rates: 3 per cent more minutes can lift raw goal counts without improving the rate. Record match length rather than assuming 90 minutes.</p>
+<p>VAR contributes to added time, but it is not the only cause. Substitutions, injuries, celebrations, and time-wasting all count. Attributing the whole increase to VAR overstates its role.</p>
+      </section>
+  <aside class="ad-slot ad-slot--inline" aria-label="Advertisement" data-ad-slot="0000000002">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      <section aria-labelledby="game-state">
+        <h2 id="game-state">Game state after a review</h2>
+        <p>A VAR decision is not just a decision. It is a state transition. A goal becomes a goal kick, a penalty is awarded or removed, a red card appears or disappears. Both teams then adjust to a new score, a new clock, and sometimes a new man advantage.</p>
+<p>Those adjustments can dominate the raw numbers. A team that has a goal disallowed may push forward and accumulate possession and shots in the next ten minutes. A team that is awarded a penalty may drop deeper to protect the lead. The totals after the review describe the response to the decision as much as the decision itself.</p>
+<p>This is why game state belongs in any VAR analysis. A review in a 0-0 match is a different event from one in a settled 3-0 match.</p>
+<p>Our guide to <a href="game-state-analysis.html">game state and tactical change</a> explains how score effects shape possession, pressing, and chance creation. The same logic applies after a review, with the clock also moved.</p>
+      </section>
+      <section aria-labelledby="why-old-baselines-mislead">
+        <h2 id="why-old-baselines-mislead">Why old baselines mislead</h2>
+        <p>Old baselines are not useless, but they answer a different question. A pre-VAR penalty rate describes a game without video reviews, under the handball interpretation and added-time conventions of that time. Using it for a modern match assumes those conditions still hold.</p>
+<p>The break is not always sharp. Some leagues adopted VAR midway through a season, some used it only in certain competitions, and early seasons had technical problems and long delays. A clean split may not exist in the data.</p>
+<p>Recording conventions add another layer. Providers differ on whether added time is included, how own goals are assigned, and whether a penalty rebound counts as a separate shot. Mixing providers can manufacture an accounting difference.</p>
+<p>There is also a selection issue. The clubs, tactical styles, and share of matches involving dominant teams may differ between eras. Before-and-after comparisons describe the whole package, not an isolated VAR effect.</p>
+      </section>
+      <section aria-labelledby="worked-example">
+        <h2 id="worked-example">A worked example</h2>
+        <p>The table below is invented for teaching. It compares two hypothetical samples of 400 matches, one before VAR and one later, with rates per 100 matches. The numbers do not represent any real league.</p>
+<div class="table-wrap">
+<table>
+<caption>Invented pre-VAR and VAR-era rates per 100 matches</caption>
+<thead><tr><th>Measure</th><th>Pre-VAR</th><th>VAR era</th><th>Difference</th></tr></thead>
+<tbody>
+<tr><td>Penalties awarded</td><td>22</td><td>27</td><td>+5</td></tr>
+<tr><td>Penalty conversion</td><td>77%</td><td>79%</td><td>+2 points</td></tr>
+<tr><td>Goals disallowed</td><td>2</td><td>8</td><td>+6</td></tr>
+<tr><td>Offside goals allowed</td><td>5</td><td>2</td><td>-3</td></tr>
+<tr><td>Red cards</td><td>6.0</td><td>6.5</td><td>+0.5</td></tr>
+<tr><td>Added time per match</td><td>4.2 min</td><td>6.9 min</td><td>+2.7 min</td></tr>
+<tr><td>Goals from the 90th minute</td><td>8</td><td>11</td><td>+3</td></tr>
+<tr><td>Total goals per match</td><td>2.65</td><td>2.72</td><td>+0.07</td></tr>
+</tbody>
+</table>
+</div>
+<p>The penalty rows show a real but modest effect. Twenty-two penalties at 77 per cent produce about 16.9 goals per 100 matches; twenty-seven at 79 per cent produce about 21.3. The difference is roughly 4.4 goals per 100, or 0.04 per match. A single penalty can feel decisive, but the league average moves slowly.</p>
+<p>The disallowed-goal rows are harder to read. Six more goals are disallowed per 100 matches, while three fewer offside goals are allowed. If those categories overlapped perfectly, the net would be three fewer goals per 100, or 0.03 per match. They do not, because a disallowed goal can be ruled out for a foul or handball. The table is a set of counts, not a clean accounting identity.</p>
+<p>Added time is the largest change. An extra 2.7 minutes is about 3 per cent more match time, consistent with a small rise in total goals. The late-goal row rises by three per 100, but that is a small count and should not be treated as precise. The overall picture is a modest shift in the number and timing of goals.</p>
+      </section>
+      <section aria-labelledby="analysing-across-eras">
+        <h2 id="analysing-across-eras">How to analyse across the eras</h2>
+        <p>Start by defining the eras around rule changes, not just the date VAR arrived. Added-time enforcement in 2022 was a separate break, and handball interpretation in 2019 was another. A timeline with several markers is more honest than a single split.</p>
+<p>Use rates rather than raw totals. Penalties per 100 matches, goals per 90 minutes, and disallowed goals per 100 are easier to compare than season totals. Report the sample size and uncertainty, especially for rare events such as red cards and penalty rebounds.</p>
+<p>Keep process and outcome separate. Shots, expected goals, and box entries describe chance creation; goals and penalty awards describe outcomes. A change in penalty awards may show up in goals without any change in open-play chance quality.</p>
+<p>Finally, describe the difference as an association. Before-and-after data can show that rates moved, but it cannot isolate VAR from concurrent rule changes, squad turnover, and tactical trends. A pattern that replicates across leagues is stronger evidence. That is a reason to phrase conclusions carefully, not to ignore the data.</p>
+      </section>
+      <section aria-labelledby="common-mistakes">
+        <h2 id="common-mistakes">Common mistakes</h2>
+        <ul>
+<li><strong>Using one cut-off date.</strong> VAR arrived at different times, and other rules changed inside the era. A single split can mix treatments.</li>
+<li><strong>Comparing raw season totals.</strong> Different match counts and longer matches distort totals. Use per-match or per-90 rates.</li>
+<li><strong>Ignoring added time.</strong> More minutes mean more chances for late goals. A rise in raw goals may be a rise in exposure rather than a rise in rate.</li>
+<li><strong>Blaming VAR for every change.</strong> Handball interpretation, substitution rules, and timekeeping directives all moved in the same period.</li>
+<li><strong>Overreading small counts.</strong> Red cards and penalty rebounds are rare. A difference of a few events per 100 matches is compatible with noise.</li>
+</ul>
+      </section>
+        
+  <section class="article-faq" aria-labelledby="article-faq-title">
+    <h2 id="article-faq-title">Frequently asked questions</h2>
+    
+    <details class="faq-item">
+      <summary>Did VAR increase the number of penalties?</summary>
+      <div class="faq-answer"><p>Penalty awards rose in many leagues after VAR, but the increase was modest and varied. Handball interpretation and review thresholds make it hard to attribute the whole rise to VAR.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Does VAR reduce the number of goals?</summary>
+      <div class="faq-answer"><p>There is no simple answer. More goals are disallowed, but more accurate offside decisions can also allow goals that would previously have been flagged. Longer added time and more penalties push the other way. The net effect is small and competition-specific.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Can pre-VAR data still be used in analysis?</summary>
+      <div class="faq-answer"><p>Yes, but with care. Pre-VAR data remains useful for style, chance creation, and many tactical questions. Baselines for penalties, disallowed goals, added time, and late goals should be recalculated for the era you are studying.</p></div>
+    </details>
+  </section>
+        
+  <div class="author-box">
+    <div class="avatar" aria-hidden="true">N</div>
+    <div>
+      <strong>Nyasha</strong>
+      <p>Founder and editor of Elite Football Predictor. Writes about football data, tactical structure, and the limits of prediction. No tips, no bookmaker links, no invented track record.</p>
+      <p><a href="../about.html">About the author</a> &middot; <a href="../editorial-policy.html">Editorial policy</a> &middot; <a href="../contact.html">Contact</a></p>
+    </div>
+  </div>
+        
+  <aside class="ad-slot ad-slot--end" aria-label="Advertisement" data-ad-slot="0000000004">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      </article>
+      <aside class="article-side" aria-label="Article contents and advertising">
+        
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#what-var-changes">What VAR actually changes</a></li><li><a href="#penalties">Penalties: a modest shift, not a revolution</a></li><li><a href="#offsides-and-added-time">Offsides, added time, and match length</a></li><li><a href="#game-state">Game state after a review</a></li><li><a href="#why-old-baselines-mislead">Why old baselines mislead</a></li><li><a href="#worked-example">A worked example</a></li><li><a href="#analysing-across-eras">How to analyse across the eras</a></li><li><a href="#common-mistakes">Common mistakes</a></li>
+    </ol>
+  </nav>
+        
+  <aside class="ad-slot ad-slot--sidebar" aria-label="Advertisement" data-ad-slot="0000000003">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+        <div class="side-note">
+          <strong>How to read this site</strong>
+          <p>Every number here is an estimate. We explain the method, show the uncertainty, and never present a model output as advice.</p>
+          <p><a href="../editorial-policy.html">Our editorial policy</a></p>
+        </div>
+      </aside>
+    </div>
+    <div class="wrap">
+  <aside class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Related reading</h2>
+    <div class="related-grid">
+      
+      <a class="related-card" href="referee-tendencies.html">
+        <span class="cat">Tactics</span>
+        <strong>Referee Tendencies in Football Analysis</strong>
+      </a>
+      <a class="related-card" href="game-state-analysis.html">
+        <span class="cat">Tactics</span>
+        <strong>Game State and Tactical Change</strong>
+      </a>
+      <a class="related-card" href="penalty-analysis.html">
+        <span class="cat">Tactics</span>
+        <strong>Penalty Analysis in Football</strong>
+      </a>
+    </div>
+  </aside></div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">EFP</span>
+            <strong>Elite Football Predictor</strong>
+          </div>
+          <p>Football analytics explained in plain language. We publish original guides, a transparent statistical model, and honest notes on uncertainty.</p>
+          <p class="footer-age"><span class="age-badge">18+</span> Estimates are not advice. If gambling is affecting your life, stop and seek support.</p>
+        </div>
+        <nav aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explore</h2>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../predictor.html">Predictor tool</a></li>
+            <li><a href="./">Articles</a></li>
+            <li><a href="./?category=xG%20and%20Stats">xG and stats</a></li>
+            <li><a href="./?category=Tactics">Tactics</a></li>
+            <li><a href="../glossary.html">Glossary</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-company">
+          <h2 id="footer-company">Company</h2>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../editorial-policy.html">Editorial policy</a></li>
+            <li><a href="./?category=Beginner%20Guides">Beginner guides</a></li>
+            <li><a href="./?category=Leagues">League guides</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-legal">
+          <h2 id="footer-legal">Legal</h2>
+          <ul>
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+            <li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+            <li><button class="link-button" type="button" data-open-consent>Manage cookie settings</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-help">
+        <p><strong>Need support?</strong> GambleAware, BeGambleAware and Gamblers Anonymous offer free, independent help.</p>
+        <div class="footer-help-links">
+          <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+          <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+          <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elite Football Predictor. All rights reserved.</p>
+        <p>Estimates are not advice. No bookmaker links. No betting transactions. 18+.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <section class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+    <h2 id="cookieTitle">Cookies and your choice</h2>
+    <p id="cookieText">We use essential cookies to run the site. With your permission, we also use analytics and advertising cookies to understand traffic and fund the site. You can change your choice at any time. Read our <a href="../privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-consent="reject">Reject non-essential</button>
+      <button class="btn btn-primary btn-sm" type="button" data-consent="accept">Accept all</button>
+    </div>
+    <p class="cookie-note">Essential storage is always on. Advertising and analytics stay off until you accept.</p>
+  </section>
+  
+  <script src="../assets/js/predictor.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
