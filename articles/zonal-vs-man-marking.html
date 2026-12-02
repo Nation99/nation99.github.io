@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zonal vs Man Marking in Football</title>
+  <meta name="description" content="Zonal, man and hybrid marking at set pieces and in open play: the trade-offs, and how to judge a system beyond goals conceded.">
+  <meta name="author" content="Nyasha">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://nation99.github.io/articles/zonal-vs-man-marking.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <meta property="og:site_name" content="Elite Football Predictor">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Zonal vs Man Marking in Football">
+  <meta property="og:description" content="Zonal, man and hybrid marking at set pieces and in open play: the trade-offs, and how to judge a system beyond goals conceded.">
+  <meta property="og:url" content="https://nation99.github.io/articles/zonal-vs-man-marking.html">
+  <meta property="og:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta property="article:modified_time" content="2026-12-01">
+  <meta property="article:section" content="Tactics">
+  <meta property="article:tag" content="zonal marking">
+  <meta property="article:tag" content="man marking">
+  <meta property="article:tag" content="set pieces">
+  <meta property="article:tag" content="defending">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zonal vs Man Marking in Football">
+  <meta name="twitter:description" content="Zonal, man and hybrid marking at set pieces and in open play: the trade-offs, and how to judge a system beyond goals conceded.">
+  <meta name="twitter:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta name="twitter:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <meta name="adsense-client" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("efp-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    }());
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('js', new Date());
+    gtag('config', 'G-DHC4SNTD6B', { anonymize_ip: true });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DHC4SNTD6B"></script>
+  <!-- AdSense: replace site.adsenseClient with your approved publisher ID and rebuild. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://nation99.github.io/#website","url":"https://nation99.github.io/","name":"Elite Football Predictor","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","publisher":{"@id":"https://nation99.github.io/#organization"},"inLanguage":"en-GB","potentialAction":{"@type":"SearchAction","target":"https://nation99.github.io/articles/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://nation99.github.io/#organization","name":"Elite Football Predictor","url":"https://nation99.github.io/","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","email":"usatonlinetools@gmail.com","logo":{"@type":"ImageObject","url":"https://nation99.github.io/assets/logo.png","width":512,"height":512},"founder":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publishingPrinciples":"https://nation99.github.io/editorial-policy.html","contactPoint":{"@type":"ContactPoint","email":"usatonlinetools@gmail.com","contactType":"editorial"}},{"@type":"WebPage","@id":"https://nation99.github.io/articles/zonal-vs-man-marking.html#webpage","url":"https://nation99.github.io/articles/zonal-vs-man-marking.html","name":"Zonal vs Man Marking in Football","description":"Zonal, man and hybrid marking at set pieces and in open play: the trade-offs, and how to judge a system beyond goals conceded.","isPartOf":{"@id":"https://nation99.github.io/#website"},"inLanguage":"en-GB","about":{"@id":"https://nation99.github.io/#organization"}},{"@type":"BreadcrumbList","@id":"https://nation99.github.io/articles/zonal-vs-man-marking.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nation99.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://nation99.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Tactics","item":"https://nation99.github.io/articles/?category=Tactics"},{"@type":"ListItem","position":4,"name":"Zonal vs Man Marking in Football"}]},{"@type":"Article","@id":"https://nation99.github.io/articles/zonal-vs-man-marking.html#article","headline":"Zonal vs Man Marking in Football","description":"Zonal, man and hybrid marking at set pieces and in open play: the trade-offs, and how to judge a system beyond goals conceded.","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publisher":{"@id":"https://nation99.github.io/#organization"},"mainEntityOfPage":{"@id":"https://nation99.github.io/articles/zonal-vs-man-marking.html#webpage"},"articleSection":"Tactics","keywords":"zonal marking, man marking, set pieces, defending","image":{"@type":"ImageObject","url":"https://nation99.github.io/assets/og-default.png","width":1200,"height":630},"inLanguage":"en-GB","isAccessibleForFree":true},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is zonal marking better than man marking?","acceptedAnswer":{"@type":"Answer","text":"There is no universal answer. Zonal marking protects central spaces and keeps shape, while man marking creates clear accountability and can disrupt specific threats. Most teams use a hybrid, and the best choice depends on the players, the opponent and the goalkeeper."}},{"@type":"Question","name":"Why do some teams use zonal marking at corners?","acceptedAnswer":{"@type":"Answer","text":"It keeps defenders in positions that protect the most dangerous spaces and makes it harder for blocks and decoy runs to drag them out of shape. It requires discipline and a goalkeeper who can handle balls into crowded areas."}},{"@type":"Question","name":"How can I tell if a marking system is working?","acceptedAnswer":{"@type":"Answer","text":"Look beyond goals conceded. First contacts, expected goals conceded per delivery, second balls won, and penalties conceded are better process measures. Split the sample by opponent and delivery type before drawing conclusions."}}]}]}</script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="brand" href="../" aria-label="Elite Football Predictor home">
+        <span class="brand-mark" aria-hidden="true">EFP</span>
+        <span class="brand-text">
+          <span>Elite Football Predictor</span>
+          <small>Analytics and education</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Home</a><a href="../predictor.html">Predictor</a><a href="./" aria-current="page">Articles</a><a href="../glossary.html">Glossary</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-menu">
+            <a href="../editorial-policy.html">Editorial policy</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../responsible-gambling.html">Responsible gambling</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="wrap">
+        <p class="mobile-label">Explore</p>
+        <ul>
+          <li><a href="../">Home</a></li><li><a href="../predictor.html">Predictor</a></li><li><a href="./" aria-current="page">Articles</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <p class="mobile-label">Policies and standards</p>
+        <ul>
+          <li><a href="../editorial-policy.html">Editorial policy</a></li><li><a href="../privacy.html">Privacy policy</a></li><li><a href="../terms.html">Terms of use</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+        </ul>
+        <p class="mobile-note">Estimates are not advice. 18+. <a href="../responsible-gambling.html">Support and responsible gambling</a>.</p>
+      </div>
+    </div>
+  </header>
+  
+  <main id="main">
+    <div class="wrap">
+      
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../">Home</a></li><li><a href="./">Articles</a></li><li><a href="./?category=Tactics">Tactics</a></li><li><span aria-current="page">Zonal vs Man Marking in Football</span></li>
+    </ol>
+  </nav>
+      <header class="article-header">
+        <p class="eyebrow">Tactics</p>
+        <h1>Zonal vs Man Marking in Football</h1>
+        <p class="article-dek">Zonal and man marking are answers to the same question: who is responsible for which opponent? Most teams use a mixture of both.</p>
+        <div class="byline">
+          <span>By <strong>Nyasha</strong></span>
+          <span>Published <time datetime="2026-12-01">1 December 2026</time></span>
+          <span>Last updated <time datetime="2026-12-01">1 December 2026</time></span>
+          <span>9 min read</span>
+        </div>
+      </header>
+    </div>
+    <div class="wrap">
+  <aside class="ad-slot ad-slot--hero" aria-label="Advertisement" data-ad-slot="0000000001">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside></div>
+    <div class="wrap article-layout">
+      <article class="article-body">
+        <p>Every corner and every defensive sequence asks the same question: who is responsible for which opponent? Zonal marking gives each defender a space to protect. Man marking gives each defender a player to follow. Most teams use a mixture of both.</p>
+<p>The debate is often framed as a contest between two systems, with one described as modern and the other as old-fashioned. In practice, the choice depends on the players, the opponent, the goalkeeper and the type of delivery. This guide explains both systems, the hybrids that dominate real football, and how to judge a marking scheme without reducing the question to goals conceded.</p>
+        
+  <aside class="takeaways" aria-labelledby="takeaways-title">
+    <h2 id="takeaways-title">Key takeaways</h2>
+    <ul><li>Zonal marking assigns defenders to spaces; man marking assigns them to opponents; most teams combine the two.</li><li>At set pieces, zonal schemes protect central zones but can be attacked by runners arriving with momentum.</li><li>Man marking creates clear accountability but can be dragged out of shape by blocks, screens and movement.</li><li>In open play the labels are less distinct, because players switch between tracking space and tracking opponents.</li><li>Goals conceded is a noisy verdict; first contacts, chance quality and second balls are better process measures.</li></ul>
+  </aside>
+        
+      <section aria-labelledby="two-basic-ideas">
+        <h2 id="two-basic-ideas">The two basic ideas</h2>
+        <p>Zonal marking divides the dangerous area into zones and gives each defender responsibility for the ball that enters that zone. The defender attacks the ball, not the player. A corner routine might place one defender on the near post, two in the central zone, one at the far post, and others on the edge of the box.</p>
+<p>Man marking gives each defender an opponent. The defender follows that player, contests his runs, and tries to prevent him from reaching the ball cleanly. The distinction is clean in theory and blurry in practice: a zonal defender still reacts to the player in his zone, and a man marker still has to defend the space behind him.</p>
+      </section>
+      <section aria-labelledby="zonal-set-pieces">
+        <h2 id="zonal-set-pieces">Zonal marking at set pieces</h2>
+        <p>The main advantage of zonal marking is structural. Defenders start in positions that protect the most dangerous spaces, usually the central corridor in front of goal. They can attack the ball from a balanced stance, and they are less likely to be dragged out of the box by a decoy run. It also helps against blocks and screens, because the defender is watching the ball and the zone rather than a single opponent.</p>
+<p>The weaknesses are equally real. A zonal defender may be standing still when an attacker arrives with a run, which gives the attacker momentum in the aerial duel. Responsibility can be unclear when two players converge on the same zone, or when the ball is delivered into the gap between zones. The goalkeeper has to be comfortable coming for balls that land in crowded areas.</p>
+<p>Zonal marking also requires discipline. A defender who abandons his zone to chase a runner creates a hole for someone else. The system works when everyone trusts the structure and the goalkeeper organises it.</p>
+      </section>
+      <section aria-labelledby="man-marking-set-pieces">
+        <h2 id="man-marking-set-pieces">Man marking at set pieces</h2>
+        <p>Man marking makes accountability visible. Each defender knows who he has, and each attacker knows he is being followed. That can be useful against a team with one dominant aerial threat, because the best defender can be assigned to that player rather than to a zone. It can also be more aggressive, because a marker can get tight, disrupt the attacker's run early, and make it harder for him to generate power.</p>
+<p>The weakness is that man marking is vulnerable to movement and obstruction. A well-timed block can free an attacker for a moment, which is enough at a corner. A defender who is dragged towards the near post can leave the far post open, and a single lost duel can produce a clear header.</p>
+<p>Man marking also demands stamina. Chasing a runner through traffic is tiring, and a defender who is worried about his opponent may lose sight of the ball.</p>
+      </section>
+  <aside class="ad-slot ad-slot--inline" aria-label="Advertisement" data-ad-slot="0000000002">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      <section aria-labelledby="hybrids">
+        <h2 id="hybrids">Hybrids are the norm</h2>
+        <p>Most professional teams use a hybrid. A common structure is zonal defenders in the central area, with one or two man markers assigned to the opposition's most dangerous players. Another is man marking for the first wave and zonal coverage for the second ball.</p>
+<p>The hybrid can cover the weaknesses of both systems. The zonal core protects the central spaces, while the man markers deal with the specific threats that a pure zone might miss. The cost is complexity, because players need to know which role they are in before the delivery.</p>
+<p>Hybrids also vary by delivery. A team may man mark against a short corner and switch to zonal against a deep inswinger. That is why the question "zonal or man?" is often the wrong one. The better question is which players are marking which spaces or opponents. Our guide to <a href="set-piece-delivery.html">set-piece delivery</a> explains how the type of ball changes the problem for the defence.</p>
+      </section>
+      <section aria-labelledby="open-play">
+        <h2 id="open-play">Marking in open play</h2>
+        <p>In open play, the labels are even less stable. A defender in a compact block is effectively defending a zone, because he is responsible for the space in front of him and the runners who enter it. A midfielder tracking a specific opponent is man marking, at least for that phase.</p>
+<p>Most teams combine the two. A back four may hold a line and defend space, while a midfielder is assigned to the opponent's deepest playmaker. A pressing team may man mark in the first line and defend zonally behind it. The scheme can change with the ball, the score and the opponent's shape.</p>
+<p>Man marking in open play is demanding. A defender who follows a striker across the pitch can be pulled out of the back line, opening space for another attacker. That is why pure man marking across the whole team is rare at the highest level.</p>
+<p>For a deeper look at the structure behind these choices, our guide to the <a href="low-block-defending.html">low block</a> explains how compactness and distances shape a defensive plan.</p>
+      </section>
+      <section aria-labelledby="worked-example">
+        <h2 id="worked-example">A worked example</h2>
+        <p>The table below is invented for teaching. It compares two teams over 15 matches, with roughly 90 corners defended by each. The numbers show how two different marking schemes can produce the same goal count.</p>
+<table>
+<caption>Illustrative set-piece defensive profiles over 15 matches (invented for teaching)</caption>
+<thead><tr><th>Measure</th><th>Team A: zonal core</th><th>Team B: man marking</th></tr></thead>
+<tbody>
+<tr><td>Corners defended</td><td>92</td><td>88</td></tr>
+<tr><td>Goals conceded from corners</td><td>4</td><td>4</td></tr>
+<tr><td>Expected goals conceded per corner</td><td>0.071</td><td>0.104</td></tr>
+<tr><td>First contact conceded</td><td>38%</td><td>52%</td></tr>
+<tr><td>Second balls won</td><td>46%</td><td>41%</td></tr>
+<tr><td>Penalties conceded from set pieces</td><td>0</td><td>2</td></tr>
+</tbody>
+</table>
+<p>Both teams conceded four goals, so a simple goals-conceded verdict would call them equal. The process numbers tell a different story. Team A gave up fewer first contacts and less expected goals per corner, and it conceded no penalties. Team B conceded more first contacts and more chance quality, but its four goals came from a smaller number of clear chances or from poor finishing by opponents.</p>
+<p>The gap in expected goals per corner is the most useful signal. Over 92 corners, 0.071 per corner is about 6.5 expected goals, while 0.104 per corner over 88 corners is about 9.2. Team A's process was better even though the goal count was identical. That does not prove zonal marking is superior. Team A may have faced weaker delivery, or its goalkeeper may have claimed more balls. The example shows why goals alone are a weak judge.</p>
+      </section>
+      <section aria-labelledby="judging-a-system">
+        <h2 id="judging-a-system">Judging a system beyond goals conceded</h2>
+        <p>Goals conceded from set pieces are noisy. A team can concede two goals from deflections in a month and look terrible, or concede none from several clear chances and look solid. The process measures are more stable, though none is perfect.</p>
+<p>First contact is a useful starting point. If a team concedes the first header repeatedly, the marking scheme is not preventing the delivery from finding a target. Expected goals per delivery adds quality, second balls show whether the defence is recovering, and penalties show whether the scheme is forcing desperate challenges. The goalkeeper is part of the system, because a keeper who claims crosses reduces the value of space protection. Our guide to <a href="defensive-actions-data.html">defensive actions</a> explains why these counts need context.</p>
+<p>Finally, split the sample. A scheme may work against one type of delivery and struggle against another. Look at the opponent, the delivery zone, and the game state.</p>
+      </section>
+      <section aria-labelledby="common-mistakes">
+        <h2 id="common-mistakes">Common mistakes</h2>
+        <ul>
+<li><strong>Judging the system by goals alone.</strong> A handful of goals can hide a strong or weak process.</li>
+<li><strong>Assuming zonal means passive.</strong> Zonal defenders still attack the ball; the assignment is spatial, not static.</li>
+<li><strong>Assuming man marking means tight.</strong> A marker can be beaten by a block or a run.</li>
+<li><strong>Ignoring the goalkeeper.</strong> The keeper's range and decision-making change what a scheme can afford to concede.</li>
+<li><strong>Overreading a small sample.</strong> Set-piece goals are rare, and a few matches cannot settle the debate.</li>
+</ul>
+<p>The common thread is that marking is a process, not a label. The useful question is whether the assignments produce the intended contacts and protect the intended spaces.</p>
+      </section>
+      <section aria-labelledby="what-the-choice-depends-on">
+        <h2 id="what-the-choice-depends-on">What the choice depends on</h2>
+        <p>There is no universally superior scheme. A team with dominant aerial defenders may be comfortable man marking, while a team with a young or slow defence may prefer a zonal core that protects space and reduces duels. A goalkeeper who commands his area makes both schemes easier, and the opponent matters too: teams that use blocks and screens are harder to man mark, while teams that load the six-yard box can stretch a zone.</p>
+<p>The honest conclusion is that the debate is often about execution rather than philosophy. A well-drilled zonal scheme beats a poorly drilled man-marking one, and the reverse is also true. Judge the organisation, the communication and the process, not the word used to describe it.</p>
+      </section>
+        
+  <section class="article-faq" aria-labelledby="article-faq-title">
+    <h2 id="article-faq-title">Frequently asked questions</h2>
+    
+    <details class="faq-item">
+      <summary>Is zonal marking better than man marking?</summary>
+      <div class="faq-answer"><p>There is no universal answer. Zonal marking protects central spaces and keeps shape, while man marking creates clear accountability and can disrupt specific threats. Most teams use a hybrid, and the best choice depends on the players, the opponent and the goalkeeper.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Why do some teams use zonal marking at corners?</summary>
+      <div class="faq-answer"><p>It keeps defenders in positions that protect the most dangerous spaces and makes it harder for blocks and decoy runs to drag them out of shape. It requires discipline and a goalkeeper who can handle balls into crowded areas.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>How can I tell if a marking system is working?</summary>
+      <div class="faq-answer"><p>Look beyond goals conceded. First contacts, expected goals conceded per delivery, second balls won, and penalties conceded are better process measures. Split the sample by opponent and delivery type before drawing conclusions.</p></div>
+    </details>
+  </section>
+        
+  <div class="author-box">
+    <div class="avatar" aria-hidden="true">N</div>
+    <div>
+      <strong>Nyasha</strong>
+      <p>Founder and editor of Elite Football Predictor. Writes about football data, tactical structure, and the limits of prediction. No tips, no bookmaker links, no invented track record.</p>
+      <p><a href="../about.html">About the author</a> &middot; <a href="../editorial-policy.html">Editorial policy</a> &middot; <a href="../contact.html">Contact</a></p>
+    </div>
+  </div>
+        
+  <aside class="ad-slot ad-slot--end" aria-label="Advertisement" data-ad-slot="0000000004">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      </article>
+      <aside class="article-side" aria-label="Article contents and advertising">
+        
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#two-basic-ideas">The two basic ideas</a></li><li><a href="#zonal-set-pieces">Zonal marking at set pieces</a></li><li><a href="#man-marking-set-pieces">Man marking at set pieces</a></li><li><a href="#hybrids">Hybrids are the norm</a></li><li><a href="#open-play">Marking in open play</a></li><li><a href="#worked-example">A worked example</a></li><li><a href="#judging-a-system">Judging a system beyond goals conceded</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#what-the-choice-depends-on">What the choice depends on</a></li>
+    </ol>
+  </nav>
+        
+  <aside class="ad-slot ad-slot--sidebar" aria-label="Advertisement" data-ad-slot="0000000003">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+        <div class="side-note">
+          <strong>How to read this site</strong>
+          <p>Every number here is an estimate. We explain the method, show the uncertainty, and never present a model output as advice.</p>
+          <p><a href="../editorial-policy.html">Our editorial policy</a></p>
+        </div>
+      </aside>
+    </div>
+    <div class="wrap">
+  <aside class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Related reading</h2>
+    <div class="related-grid">
+      
+      <a class="related-card" href="set-piece-delivery.html">
+        <span class="cat">Tactics</span>
+        <strong>Set-Piece Delivery: Corners and Free Kicks</strong>
+      </a>
+      <a class="related-card" href="low-block-defending.html">
+        <span class="cat">Tactics</span>
+        <strong>The Low Block: Defending Deep in Football</strong>
+      </a>
+      <a class="related-card" href="defensive-actions-data.html">
+        <span class="cat">xG and Stats</span>
+        <strong>Tackles, Interceptions, and Blocks Explained</strong>
+      </a>
+    </div>
+  </aside></div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">EFP</span>
+            <strong>Elite Football Predictor</strong>
+          </div>
+          <p>Football analytics explained in plain language. We publish original guides, a transparent statistical model, and honest notes on uncertainty.</p>
+          <p class="footer-age"><span class="age-badge">18+</span> Estimates are not advice. If gambling is affecting your life, stop and seek support.</p>
+        </div>
+        <nav aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explore</h2>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../predictor.html">Predictor tool</a></li>
+            <li><a href="./">Articles</a></li>
+            <li><a href="./?category=xG%20and%20Stats">xG and stats</a></li>
+            <li><a href="./?category=Tactics">Tactics</a></li>
+            <li><a href="../glossary.html">Glossary</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-company">
+          <h2 id="footer-company">Company</h2>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../editorial-policy.html">Editorial policy</a></li>
+            <li><a href="./?category=Beginner%20Guides">Beginner guides</a></li>
+            <li><a href="./?category=Leagues">League guides</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-legal">
+          <h2 id="footer-legal">Legal</h2>
+          <ul>
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+            <li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+            <li><button class="link-button" type="button" data-open-consent>Manage cookie settings</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-help">
+        <p><strong>Need support?</strong> GambleAware, BeGambleAware and Gamblers Anonymous offer free, independent help.</p>
+        <div class="footer-help-links">
+          <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+          <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+          <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elite Football Predictor. All rights reserved.</p>
+        <p>Estimates are not advice. No bookmaker links. No betting transactions. 18+.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <section class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+    <h2 id="cookieTitle">Cookies and your choice</h2>
+    <p id="cookieText">We use essential cookies to run the site. With your permission, we also use analytics and advertising cookies to understand traffic and fund the site. You can change your choice at any time. Read our <a href="../privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-consent="reject">Reject non-essential</button>
+      <button class="btn btn-primary btn-sm" type="button" data-consent="accept">Accept all</button>
+    </div>
+    <p class="cookie-note">Essential storage is always on. Advertising and analytics stay off until you accept.</p>
+  </section>
+  
+  <script src="../assets/js/predictor.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nation99.github.io/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://nation99.github.io/predictor.html</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://nation99.github.io/articles/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://nation99.github.io/about.html</loc>
@@ -43,6 +43,22 @@
   <url>
     <loc>https://nation99.github.io/glossary.html</loc>
     <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://nation99.github.io/articles/penalty-shootout-analysis.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://nation99.github.io/articles/scouting-with-data.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://nation99.github.io/articles/two-legged-ties-analysis.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://nation99.github.io/articles/zonal-vs-man-marking.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://nation99.github.io/articles/field-tilt-analysis.html</loc>
