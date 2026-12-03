@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goalkeeper Distribution and Build-Up</title>
+  <meta name="description" content="Short and long goalkeeper distribution, passing under pressure, and why completion rate alone cannot measure how well a keeper starts attacks.">
+  <meta name="author" content="Nyasha">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://nation99.github.io/articles/goalkeeper-distribution-analysis.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <meta property="og:site_name" content="Elite Football Predictor">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Goalkeeper Distribution and Build-Up">
+  <meta property="og:description" content="Short and long goalkeeper distribution, passing under pressure, and why completion rate alone cannot measure how well a keeper starts attacks.">
+  <meta property="og:url" content="https://nation99.github.io/articles/goalkeeper-distribution-analysis.html">
+  <meta property="og:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:section" content="Tactics">
+  <meta property="article:tag" content="goalkeepers">
+  <meta property="article:tag" content="distribution">
+  <meta property="article:tag" content="build-up play">
+  <meta property="article:tag" content="pressing">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Goalkeeper Distribution and Build-Up">
+  <meta name="twitter:description" content="Short and long goalkeeper distribution, passing under pressure, and why completion rate alone cannot measure how well a keeper starts attacks.">
+  <meta name="twitter:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta name="twitter:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <meta name="adsense-client" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("efp-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    }());
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('js', new Date());
+    gtag('config', 'G-DHC4SNTD6B', { anonymize_ip: true });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DHC4SNTD6B"></script>
+  <!-- AdSense: replace site.adsenseClient with your approved publisher ID and rebuild. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://nation99.github.io/#website","url":"https://nation99.github.io/","name":"Elite Football Predictor","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","publisher":{"@id":"https://nation99.github.io/#organization"},"inLanguage":"en-GB","potentialAction":{"@type":"SearchAction","target":"https://nation99.github.io/articles/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://nation99.github.io/#organization","name":"Elite Football Predictor","url":"https://nation99.github.io/","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","email":"usatonlinetools@gmail.com","logo":{"@type":"ImageObject","url":"https://nation99.github.io/assets/logo.png","width":512,"height":512},"founder":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publishingPrinciples":"https://nation99.github.io/editorial-policy.html","contactPoint":{"@type":"ContactPoint","email":"usatonlinetools@gmail.com","contactType":"editorial"}},{"@type":"WebPage","@id":"https://nation99.github.io/articles/goalkeeper-distribution-analysis.html#webpage","url":"https://nation99.github.io/articles/goalkeeper-distribution-analysis.html","name":"Goalkeeper Distribution and Build-Up","description":"Short and long goalkeeper distribution, passing under pressure, and why completion rate alone cannot measure how well a keeper starts attacks.","isPartOf":{"@id":"https://nation99.github.io/#website"},"inLanguage":"en-GB","about":{"@id":"https://nation99.github.io/#organization"}},{"@type":"BreadcrumbList","@id":"https://nation99.github.io/articles/goalkeeper-distribution-analysis.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nation99.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://nation99.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Tactics","item":"https://nation99.github.io/articles/?category=Tactics"},{"@type":"ListItem","position":4,"name":"Goalkeeper Distribution and Build-Up"}]},{"@type":"Article","@id":"https://nation99.github.io/articles/goalkeeper-distribution-analysis.html#article","headline":"Goalkeeper Distribution and Build-Up","description":"Short and long goalkeeper distribution, passing under pressure, and why completion rate alone cannot measure how well a keeper starts attacks.","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publisher":{"@id":"https://nation99.github.io/#organization"},"mainEntityOfPage":{"@id":"https://nation99.github.io/articles/goalkeeper-distribution-analysis.html#webpage"},"articleSection":"Tactics","keywords":"goalkeepers, distribution, build-up play, pressing","image":{"@type":"ImageObject","url":"https://nation99.github.io/assets/og-default.png","width":1200,"height":630},"inLanguage":"en-GB","isAccessibleForFree":true},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between short and long goalkeeper distribution?","acceptedAnswer":{"@type":"Answer","text":"Short distribution tries to find a teammate close to the keeper and keep possession. Long distribution sends the ball further up the pitch to contest territory or a specific matchup. Both can be deliberate tactics, and the right mix depends on the team, the opponent, and the game state."}},{"@type":"Question","name":"Is a high pass completion rate good for a goalkeeper?","acceptedAnswer":{"@type":"Answer","text":"It can be, but it depends on the passes attempted. A keeper who only plays safe short passes will complete more than one asked to break a press with longer passes. Completion rate should be read alongside pass length, pressure, and what the pass achieved."}},{"@type":"Question","name":"How can I judge a goalkeeper's distribution without advanced data?","acceptedAnswer":{"@type":"Answer","text":"Watch full matches and note the pass mix, the pressure on the keeper, and whether the receiver had a clear next action. Count the errors that led to shots, and compare the keeper's choices with the team's shape. Basic event data can support that review, but video is essential."}}]}]}</script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="brand" href="../" aria-label="Elite Football Predictor home">
+        <span class="brand-mark" aria-hidden="true">EFP</span>
+        <span class="brand-text">
+          <span>Elite Football Predictor</span>
+          <small>Analytics and education</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Home</a><a href="../predictor.html">Predictor</a><a href="./" aria-current="page">Articles</a><a href="../glossary.html">Glossary</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-menu">
+            <a href="../editorial-policy.html">Editorial policy</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../responsible-gambling.html">Responsible gambling</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="wrap">
+        <p class="mobile-label">Explore</p>
+        <ul>
+          <li><a href="../">Home</a></li><li><a href="../predictor.html">Predictor</a></li><li><a href="./" aria-current="page">Articles</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <p class="mobile-label">Policies and standards</p>
+        <ul>
+          <li><a href="../editorial-policy.html">Editorial policy</a></li><li><a href="../privacy.html">Privacy policy</a></li><li><a href="../terms.html">Terms of use</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+        </ul>
+        <p class="mobile-note">Estimates are not advice. 18+. <a href="../responsible-gambling.html">Support and responsible gambling</a>.</p>
+      </div>
+    </div>
+  </header>
+  
+  <main id="main">
+    <div class="wrap">
+      
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../">Home</a></li><li><a href="./">Articles</a></li><li><a href="./?category=Tactics">Tactics</a></li><li><span aria-current="page">Goalkeeper Distribution and Build-Up</span></li>
+    </ol>
+  </nav>
+      <header class="article-header">
+        <p class="eyebrow">Tactics</p>
+        <h1>Goalkeeper Distribution and Build-Up</h1>
+        <p class="article-dek">A goalkeeper&#39;s first pass can decide where the next thirty seconds are played. Distribution is a tactical choice before it is a technical statistic.</p>
+        <div class="byline">
+          <span>By <strong>Nyasha</strong></span>
+          <span>Published <time datetime="2026-12-03">3 December 2026</time></span>
+          <span>Last updated <time datetime="2026-12-03">3 December 2026</time></span>
+          <span>9 min read</span>
+        </div>
+      </header>
+    </div>
+    <div class="wrap">
+  <aside class="ad-slot ad-slot--hero" aria-label="Advertisement" data-ad-slot="0000000001">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside></div>
+    <div class="wrap article-layout">
+      <article class="article-body">
+        <p>Goalkeeper distribution used to be a minor part of the scouting report. The keeper saved shots, commanded the box, and cleared the ball when required. The modern game asks for more. A goalkeeper may be the first passer in a build-up sequence, the spare player against a press, and the launch point for a direct attack.</p>
+<p>That change has made distribution a tactical subject as much as a technical one. A short pass that invites pressure can be a good decision if it creates a free player elsewhere. A long ball that gives away possession can be right if it relieves a press. This guide covers short and long distribution, passing under pressure, the metrics that describe it, and why completion rate alone misleads.</p>
+        
+  <aside class="takeaways" aria-labelledby="takeaways-title">
+    <h2 id="takeaways-title">Key takeaways</h2>
+    <ul><li>Short distribution asks the keeper to become an extra outfield player and depends on angles, timing, and composure.</li><li>Long distribution is a contested transfer of possession, not a failure of style.</li><li>Passing under pressure is the hardest part to measure and often the clearest difference between keepers.</li><li>Completion rate mixes pass difficulty, team instruction, and opponent behaviour.</li><li>Distribution quality should be judged by what the pass achieves, not only by whether it finds a teammate.</li></ul>
+  </aside>
+        
+      <section aria-labelledby="short-distribution">
+        <h2 id="short-distribution">Short distribution and the first line</h2>
+        <p>Short distribution starts with a goal kick, a free kick, or a back pass. The aim is to move the ball to a teammate with enough control to begin an attack. That depends on a structure ahead of the keeper. The centre-backs split, the full-backs move high or narrow, and a midfielder drops to create a passing angle.</p>
+<p>The shape creates the option. Against a two-man press, a back three with a deep midfielder can create a spare player. Against a front three, the keeper may aim for a full-back higher up or clip a pass over the first line.</p>
+<p>Short distribution carries risk near goal. A misplaced pass in the defensive third can become a shot within seconds. The risk is acceptable if the team gains control and progresses the ball, and unacceptable if the pass is played without a plan.</p>
+      </section>
+      <section aria-labelledby="long-distribution">
+        <h2 id="long-distribution">Long distribution and the contest</h2>
+        <p>Long distribution is often described as a last resort. It can be a deliberate strategy. A goal kick launched towards the touchline can target a striker who is strong in the air, with the team set up to win the second ball. A long free kick can relieve pressure and move the game into the opponent's half.</p>
+<p>Placement matters as much as distance. A ball into the opposition full-back's zone can isolate a defender and create a duel. A ball into the centre may be headed clear by a dominant centre-back. A ball into the channel can turn the defence and force it to retreat. The keeper is choosing where the next contest happens.</p>
+<p>The structure after the launch is part of the distribution. If the forwards do not compete, or the midfield does not anticipate the second ball, the long pass becomes a turnover with the team out of shape.</p>
+      </section>
+      <section aria-labelledby="passing-under-pressure">
+        <h2 id="passing-under-pressure">The keeper as an extra outfield player</h2>
+        <p>A goalkeeper who can pass under pressure gives his team an extra outfield player. The opponent cannot press with all eleven players if the keeper can safely receive and distribute. The spare player at the back becomes a genuine option, and the press has to cover more space.</p>
+<p>Passing under pressure is a different skill from passing in space. The keeper has less time, a worse view of the pitch, and less margin for error. The best keepers scan before the ball arrives, open their body, and choose the pass that relieves pressure rather than the one that looks most ambitious. Sometimes that means a short pass into midfield. Sometimes it means a long pass to a forward who can hold the ball.</p>
+<p>Starting position is part of the skill. A keeper on the edge of his box can play a short pass and become an option again. A keeper on his line is easier to press because the pass must travel further. The trade-off is the space behind him. This is why "good with his feet" is too vague. The useful question is which passes he can play when the opponent is closing him down. Our guide to <a href="pressing-intensity-ppda.html">pressing intensity</a> explains the other side of that contest.</p>
+      </section>
+  <aside class="ad-slot ad-slot--inline" aria-label="Advertisement" data-ad-slot="0000000002">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      <section aria-labelledby="measuring-distribution">
+        <h2 id="measuring-distribution">Measuring distribution quality</h2>
+        <p>Distribution metrics should describe volume, difficulty, and outcome. Volume asks how often the keeper is involved, difficulty asks how hard the passes were, and outcome asks what they achieved.</p>
+<p>Useful volume metrics include passes attempted per 90, the share of short and long passes, and touches per 90. Difficulty metrics include the share of passes under pressure, average pass length, and the distance of the nearest opponent. Outcome metrics include completion rate, progressive passes, passes into the final third, and the team's expected goals from sequences that start with the keeper.</p>
+<p>Errors deserve a separate column. An error leading to a shot is not the same as an incomplete pass. A keeper can miss a long pass by thirty metres and face no danger, or complete a short pass into a teammate who is immediately tackled.</p>
+      </section>
+      <section aria-labelledby="why-completion-misleads">
+        <h2 id="why-completion-misleads">Why completion rate alone misleads</h2>
+        <p>Completion rate depends on the passes a keeper attempts. A keeper in a short build-up team will attempt many low-risk passes and may complete 90 per cent. A keeper in a direct team may attempt more long passes and complete 65 per cent. The second keeper is not necessarily worse. He is being asked to do a different job.</p>
+<p>The opponent matters too. A keeper facing an aggressive press has less time and fewer easy options than one facing a team that drops into a block. The same keeper can post very different rates against those opponents.</p>
+<p>The alternative is not to abandon completion rate. Place it beside the pass mix. One keeper might show 88 per cent completion, a 70 per cent short pass share, and a below-average progressive pass rate. Another might show 74 per cent completion, a 40 per cent short pass share, and a much higher progressive rate. The profiles describe different styles, and both can work in the right team.</p>
+      </section>
+      <section aria-labelledby="worked-example">
+        <h2 id="worked-example">A worked example</h2>
+        <p>The table below is illustrative. It compares three invented goalkeepers over twelve matches in the same league. The numbers are invented for teaching, and the profiles show why a single completion figure cannot settle the question.</p>
+<div class="table-wrap">
+<table>
+<caption>Illustrative goalkeeper distribution profiles, invented for teaching</caption>
+<thead><tr><th>Metric per 90</th><th>Keeper A</th><th>Keeper B</th><th>Keeper C</th></tr></thead>
+<tbody>
+<tr><td>Passes attempted</td><td>38</td><td>31</td><td>44</td></tr>
+<tr><td>Completion rate</td><td>91%</td><td>78%</td><td>68%</td></tr>
+<tr><td>Average pass length</td><td>18 metres</td><td>27 metres</td><td>41 metres</td></tr>
+<tr><td>Short pass share</td><td>72%</td><td>46%</td><td>18%</td></tr>
+<tr><td>Completion under pressure</td><td>84%</td><td>76%</td><td>61%</td></tr>
+<tr><td>Progressive passes</td><td>2.4</td><td>4.1</td><td>1.8</td></tr>
+<tr><td>Errors leading to shots</td><td>1</td><td>2</td><td>1</td></tr>
+<tr><td>Team xG from build-up</td><td>0.42</td><td>0.58</td><td>0.31</td></tr>
+</tbody>
+</table>
+</div>
+<p>Keeper A is a short passer. He completes a high share of his passes and is comfortable under pressure, but he progresses the ball less often than Keeper B. Keeper B takes more risk. His completion rate is lower, but he plays more progressive passes and his team generates more expected goals from build-up. Keeper C is a long-ball specialist. His completion rate is the lowest, but his pass length and low short-pass share show that he is asked to move the game up the pitch quickly.</p>
+<p>Which keeper is best depends on the team. A side with technical centre-backs and a deep midfielder who can receive under pressure may benefit from Keeper A or B. A side with a strong target forward and a midfield set up for second balls may prefer Keeper C. The table describes styles, not a ranking.</p>
+<p>The error column adds context. Keeper B has two errors leading to shots, which is a warning sign, but twelve matches is a small sample and errors are rare events. Watch the errors, and check whether the structure left him with a safe option.</p>
+      </section>
+      <section aria-labelledby="common-mistakes">
+        <h2 id="common-mistakes">Common mistakes</h2>
+        <ul>
+<li><strong>Judging a keeper by completion rate.</strong> The number ignores pass difficulty, instruction, and the opponent's press.</li>
+<li><strong>Treating long balls as automatically bad.</strong> A well-placed long pass can relieve pressure and create a contest higher up.</li>
+<li><strong>Ignoring the pass mix.</strong> Two keepers with the same completion rate can be asked to play different passes.</li>
+<li><strong>Comparing across team styles.</strong> A short build-up keeper and a direct keeper are not running the same experiment.</li>
+<li><strong>Overreacting to one error.</strong> Look for a repeated pattern in the decision, not just the outcome.</li>
+<li><strong>Forgetting the receiver.</strong> A completed pass to a player under immediate pressure may be worse than an incomplete pass that avoids danger.</li>
+</ul>
+      </section>
+      <section aria-labelledby="limits">
+        <h2 id="limits">Limits of distribution analysis</h2>
+        <p>Distribution data describes what happened after the keeper received the ball. It does not capture the instruction, the confidence of the defence, or the quality of the movement ahead of him.</p>
+<p>The sample is also small. A keeper may attempt thirty to forty passes per match, but the difficult passes under pressure are much rarer. A dozen pressured passes over twelve matches is not enough to establish a stable skill. The numbers should be read alongside a longer history and a clear description of the role.</p>
+<p>Finally, distribution is only one part of goalkeeping. Shot stopping, command of the area, communication, and decision making still matter. The article on <a href="goalkeeper-performance-prediction.html">goalkeeper performance and prediction</a> explains how to weigh the shot-stopping side, and the guide to <a href="build-up-play-analysis.html">build-up play analysis</a> shows how the keeper fits into the larger structure.</p>
+<p>Used with those limits in mind, distribution analysis shows how a team wants to start attacks and which keepers can carry that plan under pressure.</p>
+      </section>
+        
+  <section class="article-faq" aria-labelledby="article-faq-title">
+    <h2 id="article-faq-title">Frequently asked questions</h2>
+    
+    <details class="faq-item">
+      <summary>What is the difference between short and long goalkeeper distribution?</summary>
+      <div class="faq-answer"><p>Short distribution tries to find a teammate close to the keeper and keep possession. Long distribution sends the ball further up the pitch to contest territory or a specific matchup. Both can be deliberate tactics, and the right mix depends on the team, the opponent, and the game state.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Is a high pass completion rate good for a goalkeeper?</summary>
+      <div class="faq-answer"><p>It can be, but it depends on the passes attempted. A keeper who only plays safe short passes will complete more than one asked to break a press with longer passes. Completion rate should be read alongside pass length, pressure, and what the pass achieved.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>How can I judge a goalkeeper&#39;s distribution without advanced data?</summary>
+      <div class="faq-answer"><p>Watch full matches and note the pass mix, the pressure on the keeper, and whether the receiver had a clear next action. Count the errors that led to shots, and compare the keeper&#39;s choices with the team&#39;s shape. Basic event data can support that review, but video is essential.</p></div>
+    </details>
+  </section>
+        
+  <div class="author-box">
+    <div class="avatar" aria-hidden="true">N</div>
+    <div>
+      <strong>Nyasha</strong>
+      <p>Founder and editor of Elite Football Predictor. Writes about football data, tactical structure, and the limits of prediction. No tips, no bookmaker links, no invented track record.</p>
+      <p><a href="../about.html">About the author</a> &middot; <a href="../editorial-policy.html">Editorial policy</a> &middot; <a href="../contact.html">Contact</a></p>
+    </div>
+  </div>
+        
+  <aside class="ad-slot ad-slot--end" aria-label="Advertisement" data-ad-slot="0000000004">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      </article>
+      <aside class="article-side" aria-label="Article contents and advertising">
+        
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#short-distribution">Short distribution and the first line</a></li><li><a href="#long-distribution">Long distribution and the contest</a></li><li><a href="#passing-under-pressure">The keeper as an extra outfield player</a></li><li><a href="#measuring-distribution">Measuring distribution quality</a></li><li><a href="#why-completion-misleads">Why completion rate alone misleads</a></li><li><a href="#worked-example">A worked example</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#limits">Limits of distribution analysis</a></li>
+    </ol>
+  </nav>
+        
+  <aside class="ad-slot ad-slot--sidebar" aria-label="Advertisement" data-ad-slot="0000000003">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+        <div class="side-note">
+          <strong>How to read this site</strong>
+          <p>Every number here is an estimate. We explain the method, show the uncertainty, and never present a model output as advice.</p>
+          <p><a href="../editorial-policy.html">Our editorial policy</a></p>
+        </div>
+      </aside>
+    </div>
+    <div class="wrap">
+  <aside class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Related reading</h2>
+    <div class="related-grid">
+      
+      <a class="related-card" href="build-up-play-analysis.html">
+        <span class="cat">Tactics</span>
+        <strong>Build-Up Play Analysis: Progressing the Ball</strong>
+      </a>
+      <a class="related-card" href="goalkeeper-performance-prediction.html">
+        <span class="cat">Tactics</span>
+        <strong>Goalkeeper Performance and Prediction</strong>
+      </a>
+      <a class="related-card" href="pressing-intensity-ppda.html">
+        <span class="cat">Tactics</span>
+        <strong>Pressing Intensity and PPDA Explained</strong>
+      </a>
+    </div>
+  </aside></div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">EFP</span>
+            <strong>Elite Football Predictor</strong>
+          </div>
+          <p>Football analytics explained in plain language. We publish original guides, a transparent statistical model, and honest notes on uncertainty.</p>
+          <p class="footer-age"><span class="age-badge">18+</span> Estimates are not advice. If gambling is affecting your life, stop and seek support.</p>
+        </div>
+        <nav aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explore</h2>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../predictor.html">Predictor tool</a></li>
+            <li><a href="./">Articles</a></li>
+            <li><a href="./?category=xG%20and%20Stats">xG and stats</a></li>
+            <li><a href="./?category=Tactics">Tactics</a></li>
+            <li><a href="../glossary.html">Glossary</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-company">
+          <h2 id="footer-company">Company</h2>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../editorial-policy.html">Editorial policy</a></li>
+            <li><a href="./?category=Beginner%20Guides">Beginner guides</a></li>
+            <li><a href="./?category=Leagues">League guides</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-legal">
+          <h2 id="footer-legal">Legal</h2>
+          <ul>
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+            <li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+            <li><button class="link-button" type="button" data-open-consent>Manage cookie settings</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-help">
+        <p><strong>Need support?</strong> GambleAware, BeGambleAware and Gamblers Anonymous offer free, independent help.</p>
+        <div class="footer-help-links">
+          <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+          <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+          <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elite Football Predictor. All rights reserved.</p>
+        <p>Estimates are not advice. No bookmaker links. No betting transactions. 18+.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <section class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+    <h2 id="cookieTitle">Cookies and your choice</h2>
+    <p id="cookieText">We use essential cookies to run the site. With your permission, we also use analytics and advertising cookies to understand traffic and fund the site. You can change your choice at any time. Read our <a href="../privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-consent="reject">Reject non-essential</button>
+      <button class="btn btn-primary btn-sm" type="button" data-consent="accept">Accept all</button>
+    </div>
+    <p class="cookie-note">Essential storage is always on. Advertising and analytics stay off until you accept.</p>
+  </section>
+  
+  <script src="../assets/js/predictor.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

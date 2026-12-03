@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Relegation Run-In: Pressure and Form</title>
+  <meta name="description" content="Why the relegation run-in is noisy, how fixtures and motivation interact, and how to judge survival chances with process measures rather than late form.">
+  <meta name="author" content="Nyasha">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://nation99.github.io/articles/relegation-run-in-analysis.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <meta property="og:site_name" content="Elite Football Predictor">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Relegation Run-In: Pressure and Form">
+  <meta property="og:description" content="Why the relegation run-in is noisy, how fixtures and motivation interact, and how to judge survival chances with process measures rather than late form.">
+  <meta property="og:url" content="https://nation99.github.io/articles/relegation-run-in-analysis.html">
+  <meta property="og:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:section" content="Leagues">
+  <meta property="article:tag" content="relegation">
+  <meta property="article:tag" content="run-in">
+  <meta property="article:tag" content="fixture difficulty">
+  <meta property="article:tag" content="form">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Relegation Run-In: Pressure and Form">
+  <meta name="twitter:description" content="Why the relegation run-in is noisy, how fixtures and motivation interact, and how to judge survival chances with process measures rather than late form.">
+  <meta name="twitter:image" content="https://nation99.github.io/assets/og-default.png">
+  <meta name="twitter:image:alt" content="Elite Football Predictor, football analytics and education">
+  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <meta name="adsense-client" content="ca-pub-XXXXXXXXXXXXXXXX">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("efp-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    }());
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('js', new Date());
+    gtag('config', 'G-DHC4SNTD6B', { anonymize_ip: true });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DHC4SNTD6B"></script>
+  <!-- AdSense: replace site.adsenseClient with your approved publisher ID and rebuild. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://nation99.github.io/#website","url":"https://nation99.github.io/","name":"Elite Football Predictor","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","publisher":{"@id":"https://nation99.github.io/#organization"},"inLanguage":"en-GB","potentialAction":{"@type":"SearchAction","target":"https://nation99.github.io/articles/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://nation99.github.io/#organization","name":"Elite Football Predictor","url":"https://nation99.github.io/","description":"Football analytics education and a transparent match outcome model. Learn xG, xGA, odds, Poisson probabilities, and structured pre-match analysis.","email":"usatonlinetools@gmail.com","logo":{"@type":"ImageObject","url":"https://nation99.github.io/assets/logo.png","width":512,"height":512},"founder":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publishingPrinciples":"https://nation99.github.io/editorial-policy.html","contactPoint":{"@type":"ContactPoint","email":"usatonlinetools@gmail.com","contactType":"editorial"}},{"@type":"WebPage","@id":"https://nation99.github.io/articles/relegation-run-in-analysis.html#webpage","url":"https://nation99.github.io/articles/relegation-run-in-analysis.html","name":"The Relegation Run-In: Pressure and Form","description":"Why the relegation run-in is noisy, how fixtures and motivation interact, and how to judge survival chances with process measures rather than late form.","isPartOf":{"@id":"https://nation99.github.io/#website"},"inLanguage":"en-GB","about":{"@id":"https://nation99.github.io/#organization"}},{"@type":"BreadcrumbList","@id":"https://nation99.github.io/articles/relegation-run-in-analysis.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nation99.github.io/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://nation99.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Leagues","item":"https://nation99.github.io/articles/?category=Leagues"},{"@type":"ListItem","position":4,"name":"The Relegation Run-In: Pressure and Form"}]},{"@type":"Article","@id":"https://nation99.github.io/articles/relegation-run-in-analysis.html#article","headline":"The Relegation Run-In: Pressure and Form","description":"Why the relegation run-in is noisy, how fixtures and motivation interact, and how to judge survival chances with process measures rather than late form.","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Person","name":"Nyasha","url":"https://nation99.github.io/about.html"},"publisher":{"@id":"https://nation99.github.io/#organization"},"mainEntityOfPage":{"@id":"https://nation99.github.io/articles/relegation-run-in-analysis.html#webpage"},"articleSection":"Leagues","keywords":"relegation, run-in, fixture difficulty, form","image":{"@type":"ImageObject","url":"https://nation99.github.io/assets/og-default.png","width":1200,"height":630},"inLanguage":"en-GB","isAccessibleForFree":true},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is late-season form more important than the rest of the season?","acceptedAnswer":{"@type":"Answer","text":"Not automatically. Late form is a small sample and often reflects the fixture list, game state, and random events. It can reveal a real tactical change, but it should be checked against process measures and the quality of the opposition before it is given extra weight."}},{"@type":"Question","name":"How many points are usually needed to avoid relegation?","acceptedAnswer":{"@type":"Answer","text":"There is no fixed total. The safety line depends on the strength of the bottom group in a given season. Use a range based on recent seasons and the current table, then update it as results arrive. Treating one total as fixed is a mistake."}},{"@type":"Question","name":"Can a team with a good xG difference still be relegated?","acceptedAnswer":{"@type":"Answer","text":"Yes. Chance quality is only part of the game. Finishing, goalkeeping, set pieces, game management, injuries, and random events all affect results. A good xG difference makes survival more likely in a model, but it does not ensure it."}}]}]}</script>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="brand" href="../" aria-label="Elite Football Predictor home">
+        <span class="brand-mark" aria-hidden="true">EFP</span>
+        <span class="brand-text">
+          <span>Elite Football Predictor</span>
+          <small>Analytics and education</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Home</a><a href="../predictor.html">Predictor</a><a href="./" aria-current="page">Articles</a><a href="../glossary.html">Glossary</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+        <details class="nav-more">
+          <summary>More</summary>
+          <div class="nav-menu">
+            <a href="../editorial-policy.html">Editorial policy</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../responsible-gambling.html">Responsible gambling</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+          <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="wrap">
+        <p class="mobile-label">Explore</p>
+        <ul>
+          <li><a href="../">Home</a></li><li><a href="../predictor.html">Predictor</a></li><li><a href="./" aria-current="page">Articles</a></li><li><a href="../glossary.html">Glossary</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <p class="mobile-label">Policies and standards</p>
+        <ul>
+          <li><a href="../editorial-policy.html">Editorial policy</a></li><li><a href="../privacy.html">Privacy policy</a></li><li><a href="../terms.html">Terms of use</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+        </ul>
+        <p class="mobile-note">Estimates are not advice. 18+. <a href="../responsible-gambling.html">Support and responsible gambling</a>.</p>
+      </div>
+    </div>
+  </header>
+  
+  <main id="main">
+    <div class="wrap">
+      
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../">Home</a></li><li><a href="./">Articles</a></li><li><a href="./?category=Leagues">Leagues</a></li><li><span aria-current="page">The Relegation Run-In: Pressure and Form</span></li>
+    </ol>
+  </nav>
+      <header class="article-header">
+        <p class="eyebrow">Leagues</p>
+        <h1>The Relegation Run-In: Pressure and Form</h1>
+        <p class="article-dek">The run-in compresses a season into a handful of matches. Pressure is real, but it is not a measurement, and late form is a poor guide to what happens next.</p>
+        <div class="byline">
+          <span>By <strong>Nyasha</strong></span>
+          <span>Published <time datetime="2026-12-03">3 December 2026</time></span>
+          <span>Last updated <time datetime="2026-12-03">3 December 2026</time></span>
+          <span>9 min read</span>
+        </div>
+      </header>
+    </div>
+    <div class="wrap">
+  <aside class="ad-slot ad-slot--hero" aria-label="Advertisement" data-ad-slot="0000000001">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside></div>
+    <div class="wrap article-layout">
+      <article class="article-body">
+        <p>With eight matches left, the table becomes a daily topic. Fans calculate the points needed, compare run-ins, and look for a team with momentum. In practice, this is one of the least stable parts of the season to analyse.</p>
+<p>The relegation run-in combines small samples, changing incentives, fatigue, pressure, and a fixture list that is not equally difficult for every club. This guide explains why the run-in is noisy, how fixtures and motivation interact, and how to assess survival chances with process measures and honest ranges.</p>
+        
+  <aside class="takeaways" aria-labelledby="takeaways-title">
+    <h2 id="takeaways-title">Key takeaways</h2>
+    <ul><li>Relegation run-ins are small samples, so results swing more than underlying quality.</li><li>Fixture difficulty and motivation interact, and a kind schedule can be undone by opponents with little to play for.</li><li>Late-season form is mostly results, and results are a noisy summary of performance.</li><li>Process measures such as xG difference travel better than points over six or eight matches.</li><li>Survival chances are best expressed as a range of scenarios, not a single prediction.</li></ul>
+  </aside>
+        
+      <section aria-labelledby="why-the-run-in-is-noisy">
+        <h2 id="why-the-run-in-is-noisy">Why the run-in is noisy</h2>
+        <p>Football is a low-scoring sport, and the run-in is a short slice of it. Six or eight matches contain a handful of incidents that decide the season. A deflection, a red card, a penalty, or a goalkeeper error can move four points. Over thirty-eight matches those events partly cancel out. Over eight, they dominate.</p>
+<p>The sample is also selected. The teams at the bottom are there because something has gone wrong: a poor start, a managerial change, injuries, or a style that does not survive the league. Some improve after a change. Others collapse under pressure.</p>
+<p>There is a tactical shift as well. Teams that need points take more risks. Full-backs push higher, midfielders join attacks, and the defensive shape can stretch. Raw numbers change because behaviour has changed, not because quality has fallen.</p>
+      </section>
+      <section aria-labelledby="fixtures-and-motivation">
+        <h2 id="fixtures-and-motivation">Fixture difficulty and motivation</h2>
+        <p>Remaining fixtures are usually ranked by the opponent's league position. That is a start, but it is not a full description of difficulty. Style matters. A relegation candidate with a slow defence may struggle more against a direct team than against a possession side that gives it time to reset.</p>
+<p>Venue and rest also matter. Three away matches in eight days are harder than the same opponents spread across a month. Travel, recovery, and pitch quality shape what a team can do. Our guide to <a href="fixture-congestion-rotation.html">fixture congestion and rotation</a> explains why the schedule is a tactical constraint, not just a list of dates.</p>
+<p>Motivation is the most discussed and least measurable factor. An opponent in the title race has obvious reasons to play a strong team. A mid-table opponent may rotate or struggle to find intensity. An already relegated opponent may play for pride, contracts, or next season. None of those outcomes is certain, and public comments are a poor guide to what a coach will do.</p>
+<p>List the incentives without pretending to quantify them precisely. Mark each opponent as having something clear to play for, something uncertain, or little to play for. Then ask how that might change its approach, not just its effort.</p>
+      </section>
+      <section aria-labelledby="why-late-form-misleads">
+        <h2 id="why-late-form-misleads">Why late form is a weak guide</h2>
+        <p>Form is a label for recent results. It is not a force that travels into the next match. A team that has won three in a row is described as having momentum, but the run may have come against three opponents in poor condition, with two penalties and an own goal. The label hides the details.</p>
+<p>Recent results also reflect the fixture list. A bottom side that has just played the top four may look hopeless, while a side that has played four teams with nothing to play for may look transformed. Unless the opponent mix is adjusted, the form table is comparing different tests.</p>
+<p>There is a selection effect too. Teams at the bottom often change manager during the season. A new coach can produce a short bounce through novelty, simplified instructions, or a kinder schedule. That bounce may be real, but it is not automatically permanent. Late form can still be informative if it shows a tactical change or a returning player. Three wins built on better shot quality mean more than three wins built on deflections. The article on <a href="cognitive-biases-football-prediction.html">cognitive biases</a> explains why recent results feel more informative than they are.</p>
+      </section>
+  <aside class="ad-slot ad-slot--inline" aria-label="Advertisement" data-ad-slot="0000000002">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      <section aria-labelledby="worked-example">
+        <h2 id="worked-example">A worked example</h2>
+        <p>The table below is illustrative. It uses invented clubs and numbers to show how points, process, and the remaining fixture list can point in different directions. It is a teaching example, not a forecast for any real competition.</p>
+<div class="table-wrap">
+<table>
+<caption>Illustrative relegation run-in, invented for teaching</caption>
+<thead><tr><th>Club</th><th>Played</th><th>Points</th><th>Goal difference</th><th>xG difference, last 10</th><th>Average opponent points per game</th><th>Home games left</th><th>Projected points range</th></tr></thead>
+<tbody>
+<tr><td>Club A</td><td>32</td><td>30</td><td>-18</td><td>-4.2</td><td>1.35</td><td>3</td><td>3 to 7</td></tr>
+<tr><td>Club B</td><td>31</td><td>29</td><td>-12</td><td>-1.1</td><td>1.62</td><td>4</td><td>4 to 8</td></tr>
+<tr><td>Club C</td><td>32</td><td>27</td><td>-22</td><td>-6.8</td><td>1.18</td><td>2</td><td>2 to 6</td></tr>
+<tr><td>Club D</td><td>32</td><td>26</td><td>-9</td><td>+0.6</td><td>1.55</td><td>3</td><td>4 to 8</td></tr>
+</tbody>
+</table>
+</div>
+<p>Club A has the most points but the worst recent process and a harder remaining schedule. Its position looks better than its performance. Club B has a game in hand, a stronger xG difference, and four home matches left, so its range sits higher despite fewer points. Club C has the kindest fixture list on paper, but the weakest process and only two home games. Club D has the fewest points and the best xG difference, which suggests its results have been worse than its performances.</p>
+<p>The projected points range is a judgement, not a precise model output. It combines current points, matches left, opponent strength, and a rough allowance for home advantage. A range is more honest than a single total because the inputs are uncertain.</p>
+<p>Notice how easily the story changes. If Club D wins and Club A loses, the gap narrows to one and the narrative shifts. The underlying profiles have not changed.</p>
+      </section>
+      <section aria-labelledby="process-measures">
+        <h2 id="process-measures">Process measures that travel better</h2>
+        <p>No measure is reliable over eight matches, but some are more stable than points. Expected goals difference describes the quality of chances created and conceded. A team with a positive xG difference over ten matches is probably creating more than it allows, even if results have not followed.</p>
+<p>Look at the components. A team can have a healthy xG total from set pieces while creating little in open play. Another can generate good chances but concede too many from crosses. Split the numbers by phase and location, and check the share of chances that come from turnovers.</p>
+<p>Defensive structure matters as much as attacking output. A side that limits opponent touches in its own box is doing something more repeatable than one that relies on its goalkeeper making difficult saves. Schedule-adjusted points are another check: calculate points per match against top-half, middle, and bottom-third opponents. The guide to <a href="league-table-beyond-points.html">reading a league table beyond points</a> sets out the wider method.</p>
+      </section>
+      <section aria-labelledby="assessing-survival">
+        <h2 id="assessing-survival">Assessing survival chances</h2>
+        <p>The practical question is not "will this team stay up?" It is "what needs to happen for this team to stay up, and how likely is each path?" That reframing turns a binary argument into a set of scenarios.</p>
+<p>Start with a points range, not a fixed safety line. A weak bottom group can survive on fewer points; a strong one can send a team down with a total that would have been safe a year earlier. Then compare each club's remaining fixtures, home and away balance, and recent performance quality.</p>
+<p>The next step is a simple simulation or scenario table. Give each remaining match a plausible set of outcomes, based on overall strength and home advantage, and run the combinations. Even a basic model will show several possible final tables. If a club has a 55 per cent chance of survival, relegation is still very plausible.</p>
+<p>Goal difference and tiebreakers belong in the calculation, especially when clubs are separated by a point. A team with a much worse goal difference may need an extra point. Apply any points deductions explicitly, and update the estimate after each round with the method kept constant.</p>
+      </section>
+      <section aria-labelledby="common-mistakes">
+        <h2 id="common-mistakes">Common mistakes</h2>
+        <ul>
+<li><strong>Treating the form table as a forecast.</strong> Six matches are a small sample, and the opponent mix is rarely balanced.</li>
+<li><strong>Ranking fixtures by league position alone.</strong> Style, venue, rest, and motivation change the difficulty.</li>
+<li><strong>Assuming a club with nothing to play for will roll over.</strong> Relaxed teams can attack freely.</li>
+<li><strong>Ignoring the game state.</strong> A side chasing points takes risks that change its shot and possession numbers.</li>
+<li><strong>Using one projected points total.</strong> A range reflects uncertainty. A single number hides it.</li>
+<li><strong>Overreacting to one round.</strong> The table can change without the underlying performance changing.</li>
+</ul>
+      </section>
+      <section aria-labelledby="limits">
+        <h2 id="limits">Limits of run-in analysis</h2>
+        <p>The biggest limit is that motivation cannot be measured cleanly. A coach may rest players, protect a lead, or prioritise a cup match in ways that are rational but invisible to a public model. Team news arrives late, injuries change a squad, and a single red card can alter a relegation race.</p>
+<p>Public data also has gaps. Lower-league and women's competitions may have less detailed event data, and even in well-covered leagues the shot model is an estimate. Combine the table, the fixture list, the process measures, and the video. Watch whether the teams fighting relegation create chances or rely on set pieces, and whether they defend with structure or survive on last-ditch blocks.</p>
+<p>The run-in is unpredictable because it is football played under unusual pressure with a small number of matches. The aim is not to remove that uncertainty. It is to describe it clearly and update the view when the evidence changes.</p>
+      </section>
+        
+  <section class="article-faq" aria-labelledby="article-faq-title">
+    <h2 id="article-faq-title">Frequently asked questions</h2>
+    
+    <details class="faq-item">
+      <summary>Is late-season form more important than the rest of the season?</summary>
+      <div class="faq-answer"><p>Not automatically. Late form is a small sample and often reflects the fixture list, game state, and random events. It can reveal a real tactical change, but it should be checked against process measures and the quality of the opposition before it is given extra weight.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>How many points are usually needed to avoid relegation?</summary>
+      <div class="faq-answer"><p>There is no fixed total. The safety line depends on the strength of the bottom group in a given season. Use a range based on recent seasons and the current table, then update it as results arrive. Treating one total as fixed is a mistake.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Can a team with a good xG difference still be relegated?</summary>
+      <div class="faq-answer"><p>Yes. Chance quality is only part of the game. Finishing, goalkeeping, set pieces, game management, injuries, and random events all affect results. A good xG difference makes survival more likely in a model, but it does not ensure it.</p></div>
+    </details>
+  </section>
+        
+  <div class="author-box">
+    <div class="avatar" aria-hidden="true">N</div>
+    <div>
+      <strong>Nyasha</strong>
+      <p>Founder and editor of Elite Football Predictor. Writes about football data, tactical structure, and the limits of prediction. No tips, no bookmaker links, no invented track record.</p>
+      <p><a href="../about.html">About the author</a> &middot; <a href="../editorial-policy.html">Editorial policy</a> &middot; <a href="../contact.html">Contact</a></p>
+    </div>
+  </div>
+        
+  <aside class="ad-slot ad-slot--end" aria-label="Advertisement" data-ad-slot="0000000004">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+      </article>
+      <aside class="article-side" aria-label="Article contents and advertising">
+        
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#why-the-run-in-is-noisy">Why the run-in is noisy</a></li><li><a href="#fixtures-and-motivation">Fixture difficulty and motivation</a></li><li><a href="#why-late-form-misleads">Why late form is a weak guide</a></li><li><a href="#worked-example">A worked example</a></li><li><a href="#process-measures">Process measures that travel better</a></li><li><a href="#assessing-survival">Assessing survival chances</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#limits">Limits of run-in analysis</a></li>
+    </ol>
+  </nav>
+        
+  <aside class="ad-slot ad-slot--sidebar" aria-label="Advertisement" data-ad-slot="0000000003">
+    <span class="ad-label">Advertisement</span>
+    <p class="ad-placeholder">Reserved advertising space. Add your AdSense publisher and slot IDs to activate.</p>
+  </aside>
+        <div class="side-note">
+          <strong>How to read this site</strong>
+          <p>Every number here is an estimate. We explain the method, show the uncertainty, and never present a model output as advice.</p>
+          <p><a href="../editorial-policy.html">Our editorial policy</a></p>
+        </div>
+      </aside>
+    </div>
+    <div class="wrap">
+  <aside class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Related reading</h2>
+    <div class="related-grid">
+      
+      <a class="related-card" href="league-table-beyond-points.html">
+        <span class="cat">Leagues</span>
+        <strong>Reading a League Table Beyond Points</strong>
+      </a>
+      <a class="related-card" href="fixture-congestion-rotation.html">
+        <span class="cat">Tactics</span>
+        <strong>Fixture Congestion: Rotation and Recovery</strong>
+      </a>
+      <a class="related-card" href="cognitive-biases-football-prediction.html">
+        <span class="cat">Betting Education</span>
+        <strong>Cognitive Biases in Football Prediction</strong>
+      </a>
+    </div>
+  </aside></div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">EFP</span>
+            <strong>Elite Football Predictor</strong>
+          </div>
+          <p>Football analytics explained in plain language. We publish original guides, a transparent statistical model, and honest notes on uncertainty.</p>
+          <p class="footer-age"><span class="age-badge">18+</span> Estimates are not advice. If gambling is affecting your life, stop and seek support.</p>
+        </div>
+        <nav aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explore</h2>
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../predictor.html">Predictor tool</a></li>
+            <li><a href="./">Articles</a></li>
+            <li><a href="./?category=xG%20and%20Stats">xG and stats</a></li>
+            <li><a href="./?category=Tactics">Tactics</a></li>
+            <li><a href="../glossary.html">Glossary</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-company">
+          <h2 id="footer-company">Company</h2>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../editorial-policy.html">Editorial policy</a></li>
+            <li><a href="./?category=Beginner%20Guides">Beginner guides</a></li>
+            <li><a href="./?category=Leagues">League guides</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-legal">
+          <h2 id="footer-legal">Legal</h2>
+          <ul>
+            <li><a href="../privacy.html">Privacy policy</a></li>
+            <li><a href="../terms.html">Terms of use</a></li>
+            <li><a href="../disclaimer.html">Disclaimer</a></li>
+            <li><a href="../responsible-gambling.html">Responsible gambling</a></li>
+            <li><button class="link-button" type="button" data-open-consent>Manage cookie settings</button></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-help">
+        <p><strong>Need support?</strong> GambleAware, BeGambleAware and Gamblers Anonymous offer free, independent help.</p>
+        <div class="footer-help-links">
+          <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+          <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+          <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elite Football Predictor. All rights reserved.</p>
+        <p>Estimates are not advice. No bookmaker links. No betting transactions. 18+.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <section class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+    <h2 id="cookieTitle">Cookies and your choice</h2>
+    <p id="cookieText">We use essential cookies to run the site. With your permission, we also use analytics and advertising cookies to understand traffic and fund the site. You can change your choice at any time. Read our <a href="../privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-consent="reject">Reject non-essential</button>
+      <button class="btn btn-primary btn-sm" type="button" data-consent="accept">Accept all</button>
+    </div>
+    <p class="cookie-note">Essential storage is always on. Advertising and analytics stay off until you accept.</p>
+  </section>
+  
+  <script src="../assets/js/predictor.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
